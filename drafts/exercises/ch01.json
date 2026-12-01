@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ch1-q01",
+    "chapter": 1,
+    "number": 1,
+    "page": 62,
+    "lesson": "descriptive",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "教師只想描述自己班上男女學生對某議題的態度差異，這是描述還是推論？",
+    "answer": "若研究對象就是這個班，且已觀察全班，摘要這些態度是描述統計。若用這個班推測全校或其他學生，才加入推論；分類取決於問題的目標，不取決於有沒有算平均。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "先辨認「研究對象」與「已觀察對象」。",
+      "比較教師的目標是這個班，還是班級以外的人。",
+      "如果全班就是欲描述的全部對象，不需要從部分推估更大群體。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q02",
+    "chapter": 1,
+    "number": 2,
+    "page": 62,
+    "lesson": "inference",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "心理學家讓兩種學習呈現法各有 12 位受試者：描述統計和推論統計可以各做什麼？",
+    "answer": "先列各組表現、平均、中位數與散布，這是描述。接著評估樣本差異是否足以支持更廣對象的差異，並考慮抽樣不確定性，是推論。是否可談因果還要看分派方式，不能只因兩組均數不同就說某方法有效。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "想想描述統計和推論統計的界線。",
+      "先分開「整理兩組 12 人」與「推廣到其他人」。",
+      "平均與散布描述眼前資料；更廣的結論還需要抽樣與分派條件。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q03",
+    "chapter": 1,
+    "number": 3,
+    "page": 62,
+    "lesson": "percentiles",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "只說某值位於第 80 百分位，為什麼仍可能有不同計算結果？",
+    "answer": "原書列出以低於、低於等於的比例以及插值等定義。重複值與有限筆數下，各定義可能產生不同門檻。本教材採 r＝0.8(n＋1) 的插值法，端點固定在最小／最大值。回答數值前需要資料與算法，不能把它直接當成答對 80%。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "回到百分位的不同定義。",
+      "比較「小於」和「小於等於」，特別考慮重複值。",
+      "若採插值，先排序，再用 r＝0.8(n＋1) 找位置；目前還缺原始資料。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q04",
+    "chapter": 1,
+    "number": 4,
+    "page": 62,
+    "lesson": "inference",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "期初自願者用集中學習，期末自願者用分散學習。未隨機抽樣與未隨機分派，各有什麼問題？",
+    "answer": "自願參加者可能與其他學生不同，限制推廣；兩組在不同時間形成，動機、能力與學期壓力也可能不同，與學習法混淆，限制因果判斷。對「哪種方法造成較佳表現」的目標，缺乏可比較的分派尤其直接。樣本再多也不會自動排除時間混淆。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "分清隨機抽樣與隨機分派。",
+      "一個影響推廣對象，一個影響兩種方法是否公平比較。",
+      "期初與期末除了學習法不同，學生狀態與時間背景也不同。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q05",
+    "chapter": 1,
+    "number": 5,
+    "page": 62,
+    "lesson": "variables",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "自擬一個情境，指出自變項、其水準與依變項。",
+    "answer": "本專案示例：將報名者隨機分到「先看例題」或「先自行嘗試」，再測相同測驗。自變項為教學安排，有兩水準；依變項為測驗答對題數。若只觀察學生自行選擇的安排，便要另行面對自選偏差。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "選一個可以安排兩種條件的小實驗。",
+      "研究者安排的條件與最後測量的結果，角色不同。",
+      "例如安排兩種學習順序，再記錄同一測驗的答對數；請指出各自角色。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q06",
+    "chapter": 1,
+    "number": 6,
+    "page": 62,
+    "lesson": "variables",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "電影七分評級、年齡、出生國、最愛顏色、反應時間，哪些是質性或量化？",
+    "answer": "出生國、最愛顏色是類別；年齡與反應時間是量化。電影評級是有序類別，以數字記錄；若分析時近似當量化，需說明等距假設。原題的二分說法無法完整表達次序尺度，本解析保留這個限制，不把數字評級硬稱比率資料。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "數字外觀不等於變項性質。",
+      "分開類別、真正的量與有序評級。",
+      "出生國與顏色只是類別；七分評級有排序，但還沒有等距保證。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q07",
+    "chapter": 1,
+    "number": 7,
+    "page": 63,
+    "lesson": "measurement",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "把第 6 題五個變項各分到名目、次序、等距或比率尺度。",
+    "answer": "電影七分評級：次序；經過的年齡：比率；出生國：名目；最愛顏色：名目；經過的反應時間：比率。年齡若改成出生年份則沒有同樣的比率解讀，因為記錄規則變了。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "用「可分類、可排序、等差、自然零點」逐步檢查。",
+      "年齡在這裡是經過時間，不是出生年份。",
+      "反應時間零表示未經過時間；電影評級卻不能用倍數解讀心理感受。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q08",
+    "chapter": 1,
+    "number": 8,
+    "page": 63,
+    "lesson": "linear",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "判斷：公尺轉公里、邊長平方求面積、盎司轉磅、身高開根號、2X＋5、華氏轉攝氏，哪些符合本書線性轉換？",
+    "answer": "符合：公尺轉公里（固定倍數）、盎司轉磅（固定倍數）、2X＋5、華氏轉攝氏（5/9×(F−32)）。平方與平方根不符合固定 a＋bX；它們會以不同倍數改變不同位置的間距。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "檢查能否寫成固定 a＋bX。",
+      "單位轉換常是固定倍數或加常數；平方改變不同位置的間距。",
+      "逐個找 a、b；若 b 需要隨 X 改變，就不符合。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q09",
+    "chapter": 1,
+    "number": 9,
+    "page": 63,
+    "lesson": "linear",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "成績 g＝16＋3s 是否符合本書線性轉換？原始分數 s＝20 時，g 為何？",
+    "answer": "符合 Y＝a＋bX，a＝16、b＝3。代入得到 g＝16＋60＝76。用語在此含仿射轉換，不等同線性代數要求通過原點的嚴格定義。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "把式子對照 Y＝a＋bX。",
+      "辨認常數項與乘在 s 前的係數。",
+      "代入 s＝20，先算 3×20，再加 16。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q10",
+    "chapter": 1,
+    "number": 10,
+    "page": 63,
+    "lesson": "summation",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "資料 1、2、4、16，計算 ΣX、ΣX²、(ΣX)²。",
+    "answer": "ΣX＝23；ΣX²＝1＋4＋16＋256＝277；(ΣX)²＝23²＝529。最後兩項差異來自先平方還是先加總。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "注意 Σ 與平方的運算順序。",
+      "三項分別是加總、每筆先平方再加、先加總再平方。",
+      "先列 1＋2＋4＋16；平方和則是 1＋4＋16＋256。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q11",
+    "chapter": 1,
+    "number": 11,
+    "page": 63,
+    "lesson": "distributions",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "觀察附圖 A、B、C，哪個明顯正偏？哪個明顯負偏？",
+    "answer": "A 右尾長，明顯正偏；C 左尾長，明顯負偏。B 有多個起伏，不是本題明顯長尾的那兩個。這裡已以實際 PDF 圖確認；PDF 隱藏的舊文字答案曾把 A 誤對成 B，不能照抄擷取層。",
+    "lab": null,
+    "figure": "ch1-q11",
+    "mode": "box",
+    "hints": [
+      "偏態方向看長尾，不看最高峰的位置。",
+      "沿著橫軸看較稀少但延伸較遠的一端。",
+      "A 的尾巴向右延伸，C 的尾巴向左延伸；請對應正、負的數線方向。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q12",
+    "chapter": 1,
+    "number": 12,
+    "page": 63,
+    "lesson": "distributions",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "解字謎需要的時間，和字彙測驗分數，哪個較可能出現明顯偏態？",
+    "answer": "解題時間通常有下限，少數人可能花很久，因此常見長右尾。字彙分數也可能偏態，例如太簡單造成天花板效應，不能保證對稱；這是根據情境的預期，仍要查看實際資料。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "思考這兩種變項的上下界。",
+      "解題時間不能任意小，卻可能有少數人花很久。",
+      "這種少數大數值可能拖出長尾；但測驗分數也可能因題目難易而偏態。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q13",
+    "chapter": 1,
+    "number": 13,
+    "page": 64,
+    "lesson": "variables",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "Angry Moods 案例中，用來分組的參與者變項有哪些？",
+    "answer": "性別與運動參與狀態。它們可作為分析中的解釋／分組變項，但不是研究者隨機操弄的條件，因此比較不能單獨證明性別或運動造成情緒表達差異。案例為 78 人的自陳調查。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "查看 Angry Moods 的分組欄位。",
+      "找在量表作答前就存在的參與者特徵。",
+      "Sports 和 Gender 都用代碼表示組別，不是研究者隨機操弄的處理。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q14",
+    "chapter": 1,
+    "number": 14,
+    "page": 64,
+    "lesson": "variables",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "Angry Moods 案例中的依變項有哪些？",
+    "answer": "Anger-Out、Anger-In、Control-Out、Control-In，以及由它們計算的 Anger Expression 指標。指標＝AO＋AI−CO−CI＋48。它們是不同面向，不能把所有欄位都當成同一種「憤怒程度」。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "依變項是被觀察的結果。",
+      "找案例的情緒表達與控制分數，而非參與者分組代碼。",
+      "AO、AI、CO、CI 是四種分數，AE 是由它們組合的指標。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q15",
+    "chapter": 1,
+    "number": 15,
+    "page": 64,
+    "lesson": "variables",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "Anger-Out 是量化還是質性變項？",
+    "answer": "是以數值表達的量表分數，案例把它作量化變項分析。這不自動保證潛在心理特質為比率尺度；分數增加兩倍不能直接說攻擊傾向增加兩倍。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "看 Anger-Out 記錄的是類別還是數值分數。",
+      "數值可作量化分析，不等於潛在特質具有自然零點。",
+      "區分「量表得分」與「心理特質的幾倍」。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q16",
+    "chapter": 1,
+    "number": 16,
+    "page": 64,
+    "lesson": "variables",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-ratings"
+    ],
+    "prompt": "Teacher Ratings 案例的自變項是什麼？",
+    "answer": "給學生看的教師先前評價描述：有魅力（charismatic）或懲罰性（punitive），兩個水準。各組之後看同一位教師同一段演講；操弄的是事前聲譽資訊，不是實際換成兩位教師。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "先找 Teacher Ratings 實驗真正改動了什麼。",
+      "各組看的是同一段演講，因此不是教師本人不同。",
+      "不同的是演講之前收到的有魅力／懲罰性聲譽描述。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q17",
+    "chapter": 1,
+    "number": 17,
+    "page": 64,
+    "lesson": "variables",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-adhd"
+    ],
+    "prompt": "ADHD Treatment 的自變項與水準數是什麼？",
+    "answer": "藥物劑量，四水準：0（安慰劑）、0.15、0.30、0.60 mg/kg。同一參與者經歷各劑量，是重複測量，不能當作四組互不相關的人。",
+    "lab": "adhd",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "水準就是同一自變項的不同安排。",
+      "看 D0、D15、D30、D60 各代表什麼。",
+      "四欄對應四種劑量，同一人都接受過，別把人數當水準數。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch1-q18",
+    "chapter": 1,
+    "number": 18,
+    "page": 64,
+    "lesson": "measurement",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-adhd"
+    ],
+    "prompt": "ADHD Treatment 的依變項是什麼？以哪種尺度記錄？",
+    "answer": "延遲滿足作業中符合等待規則的正確反應次數，屬離散計數，零表示沒有正確反應，可把計數本身視為比率尺度。這並不表示認知能力是幾倍；題數和能力須分開。",
+    "lab": "adhd",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "看 ADHD 作業最後數的是什麼。",
+      "次數有自然零點，但能力解讀要另外證明。",
+      "零次代表沒有符合條件的正確反應；兩倍次數不直接等於兩倍能力。"
+    ],
+    "book": "online-statistics"
+  }
+]

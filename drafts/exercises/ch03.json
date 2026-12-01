@@ -1,0 +1,725 @@
+[
+  {
+    "id": "ch3-q01",
+    "chapter": 3,
+    "number": 1,
+    "page": 159,
+    "lesson": "shape",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "自擬 12 筆正偏資料，計算偏態並比較平均與中位數。",
+    "answer": "本專案示例：1、1、2、2、3、3、4、4、5、5、6、30。平均 5.500、中位數 3.500、未修正動差偏態 g₁＝2.795。先算每筆偏差、二階平均 m₂、三階平均 m₃，再算 m₃/m₂^(3/2)。此例平均高於中位數；換用小樣本修正的軟體，偏態數值會略有不同。",
+    "lab": "skew-positive",
+    "figure": null,
+    "mode": "hist",
+    "hints": [
+      "先設計多數較小、少數較大的 12 筆資料。",
+      "用 m3/m2^(3/2) 計動差偏態，並比較平均與中位數。",
+      "可保留 11 筆 1–6 的值，再加入一筆 30；注意軟體是否有小樣本修正。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q02",
+    "chapter": 3,
+    "number": 2,
+    "page": 159,
+    "lesson": "shape",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "重做第 1 題，但改成負偏資料。",
+    "answer": "把第 1 題各值轉成 31−X，得到 30、30、29、29、28、28、27、27、26、26、25、1。平均 25.500、中位數 27.500、g₁＝-2.795。反射使偏態反號，標準差不變；此例平均低於中位數。",
+    "lab": "skew-negative",
+    "figure": null,
+    "mode": "hist",
+    "hints": [
+      "可把正偏資料在數線上反射。",
+      "取固定常數 c，逐筆算 c−X。",
+      "反射會翻轉偏態符號，但不改變標準差。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q03",
+    "chapter": 3,
+    "number": 3,
+    "page": 159,
+    "lesson": "mean-median",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "各設計三組 5 筆數字：(a) 同平均不同 SD；(b) 同平均不同中位數；(c) 同中位數不同平均。",
+    "answer": "以下為本專案原創、可逐組驗算。\n\n(a) [3,3,3,3,3]、[1,2,3,4,5]、[−1,1,3,5,7]：平均都 3，樣本 SD 為 0、√2.5、√10。\n\n(b) [0,0,0,5,10]、[0,1,2,3,9]、[1,2,3,4,5]：總和都 15、平均 3，中位數為 0、2、3。\n\n(c) [1,2,3,4,5]、[1,2,3,4,10]、[1,2,3,4,20]：中位數都 3，平均為 3、4、6。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "三個小題分別固定平均或中位數。",
+      "固定平均要固定總和；固定中位數要固定排序中間。",
+      "同平均可往左右對稱拉開；同中位數可只拉高最大值。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q04",
+    "chapter": 3,
+    "number": 4,
+    "page": 159,
+    "lesson": "center-measures",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "A＝8,5,7,1,3；B＝4,4,6,3,4；C＝6,2,3,4,1，分別求平均與中位數。",
+    "answer": "A 總和 24，平均 4.8；排序 1、3、5、7、8，中位數 5。B 總和 21，平均 4.2，中位數 4。C 總和 16，平均 3.2，中位數 3。請以實際圖表數據為準，PDF 的舊隱藏解答與表格存在不一致。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "平均先加總除以 5，中位數先排序。",
+      "三欄要分開處理，別把整張表混在一起。",
+      "A 的排序為 1、3、5、7、8；先確認可見表格，不照抄隱藏答案。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q05",
+    "chapter": 3,
+    "number": 5,
+    "page": 159,
+    "lesson": "transform-effects",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "30 筆碼數平均 10、變異數 9、SD 3。先乘 3 換成英尺，再每筆減 4，摘要如何變？",
+    "answer": "(a) 乘 3：平均 30 英尺、變異數 81 英尺²、SD 9 英尺。(b) 再減 4：平均 26、變異數仍 81、SD 仍 9。平移不改變距離，乘法對平方距離的作用是倍數平方。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "使用 Y＝a＋bX 的摘要轉換。",
+      "平均乘 b 後加 a；SD 乘 |b|；變異數乘 b²。",
+      "先 b＝3、a＝0，再把 a 改為 −4；第二步不改變距離。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q06",
+    "chapter": 3,
+    "number": 6,
+    "page": 159,
+    "lesson": "mean-median",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "原資料 15.2,18.8,19.3,19.7,20.2,21.8,22.1,29.4，22.1 誤輸為 21.2。更正後，平均、中位數、總截尾 25% 平均哪些會改？",
+    "answer": "三者中，平均和截尾平均會變，中位數不變。總和增加 0.9，所以平均增加 0.9/8＝0.1125。更正前後中央兩筆仍為 19.7、20.2，中位數 19.95。每端刪 1 筆後，22.1 或 21.2 都仍留在中間六筆，所以截尾平均增加 0.9/6＝0.15。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "檢查錯誤是否改變中央位置或被截掉的兩端。",
+      "原本與更正後，中間兩筆是否仍為 19.7、20.2？",
+      "每端只刪 1 筆時，那個誤輸值仍留在六筆中；平均的改變是 0.9 除以保留筆數。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q07",
+    "chapter": 3,
+    "number": 7,
+    "page": 160,
+    "lesson": "variability",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "承第 6 題，誤輸會改變全距、SD、變異數中的哪些？",
+    "answer": "全距不變，因為 15.2 與 29.4 未變，仍為 14.2。變異數和標準差會改：平方偏差和受那一筆及平均移動影響。不能用「不是最大最小」就判斷所有散布量都不變。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "全距只看兩端，SD／變異數使用全部偏差。",
+      "誤輸值不是最小也不是最大。",
+      "最小 15.2、最大 29.4 都沒變，但平方偏差和會改。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q08",
+    "chapter": 3,
+    "number": 8,
+    "page": 160,
+    "lesson": "additional-centers",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "只知道最小、最大與 P25、P50、P75，能決定平均、中位數、眾數、三均數、幾何平均、全距、IQR、變異數、SD 的哪些？",
+    "answer": "可確定中位數＝P50、三均數＝(P25＋2P50＋P75)/4、全距＝最大−最小、IQR＝P75−P25。其餘一般不能唯一確定，因為箱內及箱外的其他數值仍可改動。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "把已知量看成五數摘要。",
+      "哪些公式只使用這五個數？",
+      "中位、三均數、全距、IQR 都能直接寫成已知數的公式；其餘還要組內資料。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q09",
+    "chapter": 3,
+    "number": 9,
+    "page": 160,
+    "lesson": "central-tendency",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "對 1、3、4、6、12，哪個 v 讓 Σ(X−v)² 最小？哪個讓 Σ|X−v| 最小？",
+    "answer": "平方和由平均數最小化：v＝26/5＝5.2。絕對距離和由中位數最小化：v＝4。可把兩個候選值代入逐筆計算，理解兩種目標並不相同。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "最小平方損失與最小絕對損失對應不同中心。",
+      "先分別求平均與排序中間。",
+      "五筆總和 26；平方損失的候選值是 26/5，絕對損失看第三筆。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q10",
+    "chapter": 3,
+    "number": 10,
+    "page": 160,
+    "lesson": "mean-median",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "「60% 學生高於中位數」有何問題？「60% 低於平均數」可能嗎？",
+    "answer": "依通常中位數定義，嚴格高於中位數者至多一半，60% 不成立（若說四捨五入後的值或不同定義，須另註）。低於平均數超過一半則可能，例如 1、2、3、4、20，平均 6，80% 低於平均。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "中位數限制上、下各至少一半的排序。",
+      "平均數沒有把人數分成兩半的要求。",
+      "構造少數很高分，把平均拉上去，就可使多數人低於平均。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q11",
+    "chapter": 3,
+    "number": 11,
+    "page": 160,
+    "lesson": "compare-centers",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "比較三組西洋棋記憶表現，同時考慮中心與散布。",
+    "answer": "非棋手：n＝10，平均 33.040，中位數 32.600，樣本 SD 8.033，Q1 25.225，Q3 40.575，IQR 15.350\n\n初學者：n＝10，平均 46.790，中位數 48.400，樣本 SD 9.031，Q1 38.600，Q3 55.750，IQR 17.150\n\n競賽棋手：n＝10，平均 63.890，中位數 64.600，樣本 SD 15.621，Q1 49.800，Q3 77.000，IQR 27.200\n\n競賽棋手中心最高，SD 也最大；非棋手中心最低且較集中。中心差異與散布差異是不同面向，不能只以最高分比較整組。題目資料可到圖形切換器重畫盒鬚與直方圖。",
+    "lab": "chess",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "不要只比較三組最高分。",
+      "同時看平均／中位數和 SD／IQR。",
+      "計算與圖形可互相驗證；競賽組中心高，是否也比較分散？"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q12",
+    "chapter": 3,
+    "number": 12,
+    "page": 161,
+    "lesson": "center-measures",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "是非：雙峰分布有兩個眾數，也有兩個中位數。",
+    "answer": "錯。雙峰談的是兩個高峰，不表示排序的中間位置有兩個不同的慣用中位數。偶數筆時通常取兩中央值的平均；最小化絕對距離的區間非唯一，是另一個數學問題。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "眾數描述高峰，中位數描述排序中間。",
+      "兩個高峰是否必須讓排序中間也變成兩個？",
+      "把兩個群峰合併後照樣可以排序並找一個慣用中位數。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q13",
+    "chapter": 3,
+    "number": 13,
+    "page": 161,
+    "lesson": "compare-centers",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "是非：描述偏態分布最好的方式就是報平均。",
+    "answer": "錯。平均可能被尾端拉動；中位數、IQR、平均與圖形合看更完整。也沒有另一個單一統計量可對所有目標保證最好。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "想想極高值對平均的影響。",
+      "同時報中位與散布，能否補足單一平均的缺點？",
+      "沒有一個摘要在所有問題裡都最好；回到您想描述哪一種中心。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q14",
+    "chapter": 3,
+    "number": 14,
+    "page": 161,
+    "lesson": "variability",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "同一數軸下，平均 50、SD 10 會比平均 60、SD 5 更散嗎？",
+    "answer": "以標準差所衡量的散布而言，是，10 大於 5；中心在 50 或 60 不改變 SD。如果只知道這兩個摘要，仍不能保證全距、尾巴或每個局部形狀都符合相同大小順序。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "中心位置與散布大小是不同面向。",
+      "在同一量尺上比較 10 和 5 的 SD。",
+      "平均 50 或 60 只平移位置；但不能據 SD 一項確定所有形狀特徵。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q15",
+    "chapter": 3,
+    "number": 15,
+    "page": 161,
+    "lesson": "additional-centers",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "平均、中位數、三均數對極端值的敏感度有什麼差異？",
+    "answer": "平均直接使用每筆大小，單一極端值可以把它拉得任意遠。中位數主要看中央排序，較穩健。三均數看 Q1、中位數、Q3，兩端之外的值若未改動這些位置，便不影響它；但小樣本插值與四分位位置仍會影響敏感度，不能說永遠不變。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "看每種統計量實際用到哪些位置。",
+      "平均用每筆大小，中位用中央，三均數用三個四分位。",
+      "只把最大值持續拉高，若沒動到四分位，它會影響哪些摘要？"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q16",
+    "chapter": 3,
+    "number": 16,
+    "page": 161,
+    "lesson": "shape",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "平均反應時間遠高於中位數，分布可能是什麼形狀？",
+    "answer": "常提示右側有較長尾巴或較大反應時間，使平均上升。但這是線索，不是邏輯必然；混合或特殊分布可能例外。應畫直方圖與原始點確認，而不只背「平均大就是右偏」。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "平均很高可能是被大數值拉動。",
+      "長反應時間在數線哪一側？",
+      "這通常提示右尾，但還要看圖排除混合等例外。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q17",
+    "chapter": 3,
+    "number": 17,
+    "page": 161,
+    "lesson": "logarithms",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "取 log₁₀ 後平均為 1.65，原始正數資料的幾何平均為何？",
+    "answer": "幾何平均＝10^(平均 log₁₀ X)＝10^1.65≈44.668。這得到的是原始資料的幾何平均，不是算術平均；兩者一般不同。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "幾何平均是對數平均的反變換。",
+      "這裡底數明確為 10。",
+      "求 10 的 1.65 次方，不要把 1.65 直接當原始平均。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q18",
+    "chapter": 3,
+    "number": 18,
+    "page": 161,
+    "lesson": "additional-centers",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "摘要等長期間的複利投資報酬，常用哪種平均？",
+    "answer": "用成長因子 1＋r 的幾何平均，再減 1，得到等效每期複合成長率。不是直接對百分比報酬取幾何平均；成長因子須為正，且期間定義、現金流與計價必須一致。此題是複利計算示例。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "複利把每期成長因子相乘。",
+      "先把百分比 r 換成 1＋r，結果才可取正數的幾何平均。",
+      "先乘成長因子、取 n 次方根，再減 1；注意等長期間與現金流條件。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q19",
+    "chapter": 3,
+    "number": 19,
+    "page": 162,
+    "lesson": "central-tendency",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "附圖直方圖在支點平衡，估計平均、中位數與眾數。",
+    "answer": "平均是平衡支點，約 4.5。累積面積到一半的位置約在 3 左右（依圖估計，約 3–3.5）；眾數在最左側最高組，約 1。這是由分組圖作近似，不宣稱精確原始數值；若把書中小圖的舊隱藏答案當成資料，可能得到不一致結果。",
+    "lab": null,
+    "figure": "ch3-q19",
+    "mode": "box",
+    "hints": [
+      "平衡支點對應哪種中心？",
+      "眾數看最高組，中位數看累積面積一半。",
+      "支點約在 4.5；左側面積較多，半數位置在它左邊，最高組又更靠左。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q20",
+    "chapter": 3,
+    "number": 20,
+    "page": 162,
+    "lesson": "shape",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "Anger-Out 是正偏、負偏還是無偏？",
+    "answer": "這份資料的未修正動差偏態 g₁≈0.574，為輕度正偏。應與直方圖一起描述，避免把小小正值誤當成非常強的右尾；不同樣本修正公式會略改數字。",
+    "lab": "am-Anger-Out-gender",
+    "figure": null,
+    "mode": "hist",
+    "hints": [
+      "以 AO 欄的全部數值看形狀。",
+      "計算未修正三階動差偏態，同時看直方。",
+      "不要只比較某組的中位數；正值很小與很強的右偏也不同。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q21",
+    "chapter": 3,
+    "number": 21,
+    "page": 162,
+    "lesson": "variability",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "Anger-In 全距與 IQR 各為何？",
+    "answer": "最小 10、最大 31，全距 21；以 n＋1 插值，Q1＝15、Q3＝22，IQR＝7。全距使用兩端，IQR 使用中間位置，回答的是不同的散布特性。",
+    "lab": "am-Anger-In-sports",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "全距使用最大最小，IQR 使用 Q3−Q1。",
+      "先排序 Anger-In，採本教材 p(n＋1) 插值。",
+      "n＝78，Q1 位置為 .25×79；Q3 為 .75×79，再做相鄰值插值。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q22",
+    "chapter": 3,
+    "number": 22,
+    "page": 162,
+    "lesson": "center-measures",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "Control-Out 全體、運動與非運動組平均各是多少？",
+    "answer": "全體平均 23.6923；運動參與者平均 24.6800（n＝25）；非運動參與者平均 23.2264（n＝53）。全體平均須按 25 與 53 人加權，不可直接把兩組平均除以 2。",
+    "lab": "am-Control-Out-sports",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "兩組樣本數不同，總平均不能簡單平均兩個平均。",
+      "先算各組加總與人數。",
+      "總平均＝(25×運動組平均＋53×非運動組平均)/78。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q23",
+    "chapter": 3,
+    "number": 23,
+    "page": 162,
+    "lesson": "variability",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "Control-In 兩組的變異數各是多少？",
+    "answer": "本題以樣本變異數 s²、分母 n−1 計算：運動參與者 20.4767；非運動參與者 22.8229。若僅描述各組為完整母體而除以 n，結果會不同；請先說明目的，不能混用兩種分母。",
+    "lab": "am-Control-In-sports",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "本題要變異數，不是標準差。",
+      "各組分開計偏差平方和，再除以該組 n−1。",
+      "運動組 n＝25，非運動組 n＝53；分母不相同。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q24",
+    "chapter": 3,
+    "number": 24,
+    "page": 162,
+    "lesson": "compare-centers",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-flatulence"
+    ],
+    "prompt": "由 perday 直方圖預期平均或中位數較大，再實際計算。",
+    "answer": "可下載的完整列數為 34（案例文字為 35）。平均 3.8235，中位數 3；右端較大值把平均拉高，符合此圖的右偏線索。這是自陳數據，不把次數當成醫療正常標準。",
+    "lab": "flat-day",
+    "figure": null,
+    "mode": "hist",
+    "hints": [
+      "先由右尾猜測平均可能被拉高。",
+      "再用 perday 全欄加總除以筆數，並排序求中位。",
+      "以實際 TXT 的 34 列為分母，不補造網頁描述的第 35 人。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q25",
+    "chapter": 3,
+    "number": 25,
+    "page": 163,
+    "lesson": "center-measures",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-stroop"
+    ],
+    "prompt": "計算 Stroop 案例 words 的平均。",
+    "answer": "47 筆加總 756，除以 47 得 16.0851。先確認讀的是 words 而不是 colors 或 interfer，欄位名稱不同代表不同作業。",
+    "lab": "stroop-words",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "確認使用 words 欄，不是 colors。",
+      "把 47 列 words 加總。",
+      "用總和除以 47，並保留合適小數。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q26",
+    "chapter": 3,
+    "number": 26,
+    "page": 163,
+    "lesson": "variability",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-stroop"
+    ],
+    "prompt": "計算 Stroop 案例 colors 的平均與標準差。",
+    "answer": "colors：n＝47，平均 20.234，中位數 20.000，樣本 SD 3.731，Q1 17.000，Q3 23.000，IQR 6.000。SD 採樣本分母 46；先減平均、平方加總，再除以 46 並開根號。",
+    "lab": "stroop-colors",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "這次換成 colors 欄。",
+      "平均用 n，樣本變異數用 n−1，再開根號。",
+      "n＝47，所以平方偏差和除以 46；別忘了 SD 最後要開根號。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q27",
+    "chapter": 3,
+    "number": 27,
+    "page": 163,
+    "lesson": "center-measures",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-weight"
+    ],
+    "prompt": "一般體重、過重病歷的平均預期時間各是多少？",
+    "answer": "一般體重病歷（分鐘）：n＝33，平均 31.364，中位數 30.000，樣本 SD 9.864，Q1 22.500，Q3 40.000，IQR 17.500\n\n過重病歷（分鐘）：n＝38，平均 24.737，中位數 25.000，樣本 SD 9.653，Q1 18.750，Q3 30.000，IQR 11.250\n\n均數差是預期時間的差，並非直接測量實際服務或臨床品質。",
+    "lab": "physicians",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "按 WEIGHT 代碼分組，取 TIME。",
+      "一般體重 33 人，過重 38 人，各自加總除以人數。",
+      "這是預期回報時間，請勿改稱實際觀察看診時間。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q28",
+    "chapter": 3,
+    "number": 28,
+    "page": 163,
+    "lesson": "variability",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-weight"
+    ],
+    "prompt": "兩種病歷條件均數差多少？大約相差幾個標準差？",
+    "answer": "以一般體重減過重，均數差 6.6268 分鐘。「幾個 SD」必須先選標準化分母。本解析用樣本大小加權的組內合併 SD＝9.7513 分鐘，差距／合併 SD≈0.680。這是未作小樣本修正的描述性標準化差，不能只靠它判定統計顯著。",
+    "lab": "physicians",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "先求兩組均數差，統一相減方向。",
+      "標準化需要先選 SD 定義。",
+      "本解析用兩組組內平方和除以 n1＋n2−2，再開根號作合併 SD。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q29",
+    "chapter": 3,
+    "number": 29,
+    "page": 163,
+    "lesson": "additional-centers",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-leniency"
+    ],
+    "prompt": "計算微笑四組的平均、中位數、SD、IQR。",
+    "answer": "假笑：n＝34，平均 5.368，中位數 5.500，樣本 SD 1.827，Q1 3.500，Q3 6.500，IQR 3.000\n\n真誠微笑：n＝34，平均 4.912，中位數 4.750，樣本 SD 1.681，Q1 3.500，Q3 6.125，IQR 2.625\n\n苦笑：n＝34，平均 4.912，中位數 4.750，樣本 SD 1.454，Q1 4.000，Q3 5.500，IQR 1.500\n\n中性：n＝34，平均 4.118，中位數 4.000，樣本 SD 1.523，Q1 2.875，Q3 5.125，IQR 2.250\n\n統一採 n−1 的 SD、n＋1 插值的四分位；不同軟體的 IQR 算法可能略有差異。",
+    "lab": "smiles",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "四種 Smile 條件各自整理。",
+      "平均、中位、SD 和 IQR 的分母／插值規則要一致。",
+      "SD 除以 n−1；Q1／Q3 用 .25(n＋1) 與 .75(n＋1) 找位置。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q30",
+    "chapter": 3,
+    "number": 30,
+    "page": 163,
+    "lesson": "center-measures",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "ADHD 安慰劑 D0 的平均答對次數是多少？",
+    "answer": "24 人的總和為 954，平均為 39.75。小數表示平均每人，不意味某人實際答對了小數題。",
+    "lab": "adhd-zero",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "只使用 D0，不是四欄一起平均。",
+      "加總 24 個答對次數。",
+      "總和 954，請再除以實際人數，並解釋為什麼平均可有小數。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch3-q31",
+    "chapter": 3,
+    "number": 31,
+    "page": 163,
+    "lesson": "variability",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "D0 的標準差與 IQR 各是多少？",
+    "answer": "樣本 SD＝11.3147；Q1＝33、Q3＝49.5，IQR＝16.5。SD 使用所有平方偏差，IQR 使用中央位置；兩者單位都是答對次數，但衡量方式不同。",
+    "lab": "adhd-zero",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "SD 看所有偏差，IQR 看兩個排序位置。",
+      "D0 有 24 筆，SD 的平方和除以 23。",
+      "Q1／Q3 的位置為 6.25 與 18.75；插值後相減，再與 SD 比較。"
+    ],
+    "book": "online-statistics"
+  }
+]

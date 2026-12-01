@@ -1,0 +1,340 @@
+[
+  {
+    "id": "py-ch1-source-01",
+    "book": "python",
+    "chapter": 1,
+    "number": 1,
+    "page": 34,
+    "source_section": "1.4",
+    "lesson": "py-formal-language",
+    "status": "draft",
+    "origin": "source-inline-question-chinese-adaptation",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "依原書提問，設計一句結構看似正常但含不認識詞語的句子；再設計詞語都認得但排列不成句的句子。",
+    "answer": "本專案示例：第一句「小明把咕嚕嘎放在桌上」，語序可辨但其中詞語沒有共同約定的意義；第二句「桌上小明把放在書」，字都認得但結構不完整。這是自然語言類比，目的是分開基本元素與組合規則，不能直接以它判斷 Python 語法。",
+    "hints": [
+      "分清 token 和結構。",
+      "一句保留語序、換掉一個詞；另句保留詞、打亂順序。",
+      "解釋兩句分別在哪一層出問題，不只給句子。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch2-source-01",
+    "book": "python",
+    "chapter": 2,
+    "number": 1,
+    "page": 40,
+    "source_section": "2.1",
+    "lesson": "py-types",
+    "status": "draft",
+    "origin": "source-inline-question-chinese-adaptation",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "原書追問：\"17\" 與 \"3.2\" 看起來像數字，型別是什麼？",
+    "answer": "兩者都是 str。直引號把內容標成字串，type(\"17\") 在 Python 3 顯示 <class 'str'>。不要把表示內容像數字，誤當成已做型別轉換。",
+    "hints": [
+      "看引號是否是程式字串邊界。",
+      "型別由值的建立方式決定，不只看畫面。",
+      "比較 type(17) 與 type(\"17\")。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch2-source-02",
+    "book": "python",
+    "chapter": 2,
+    "number": 2,
+    "page": 43,
+    "source_section": "2.3",
+    "lesson": "py-names",
+    "status": "draft",
+    "origin": "source-inline-question-chinese-adaptation",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "依原書提問，class 只用了英文字母，為什麼仍不能當一般變數名稱？",
+    "answer": "因為 class 是保留給語法的硬關鍵字。名稱不只要符合字元規則，還要排除關鍵字；可改為 class_name。Python 3 的關鍵字清單與舊書不同，但 class 仍保留。",
+    "hints": [
+      "檢查字元合法之外還有哪個條件。",
+      "想想名稱是否已用於語言語法。",
+      "class 用來定義類別，不能用普通指定改它的用途。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch2-source-03",
+    "book": "python",
+    "chapter": 2,
+    "number": 3,
+    "page": 44,
+    "source_section": "2.5",
+    "lesson": "py-expressions",
+    "status": "draft",
+    "origin": "source-inline-question-chinese-adaptation",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "原書列四行腳本：17、3.2、\"Hello, World!\"、1+1。如何讓每行的值都顯示？",
+    "answer": "Python 3 改為四個明確輸出：print(17)、print(3.2)、print(\"Hello, World!\")、print(1 + 1)。各自另起一行。原書 print 陳述式須改為函式呼叫；不要在 .py 中保留 >>>。",
+    "hints": [
+      "一般腳本是否自動顯示每個運算式？",
+      "把每個運算式當作 print() 的引數。",
+      "字串的引號是語法，輸出內容通常不含邊界引號。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch2-source-04",
+    "book": "python",
+    "chapter": 2,
+    "number": 4,
+    "page": 47,
+    "source_section": "2.8",
+    "lesson": "py-strings",
+    "status": "draft",
+    "origin": "source-inline-question-chinese-adaptation",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "依原書提問，字串串接有哪些不同於數字加法的性質？",
+    "answer": "一般字串串接不具交換律：\"ab\" + \"cd\" 得 abcd，反向得 cdab。重複字串必須按該操作的型別規則，不能用兩個任意字串相乘。這個類比能幫助理解重複，但不能把所有數字代數規則搬過來。",
+    "hints": [
+      "先比較 a+b 與 b+a。",
+      "選不同的兩段字串，看交換後文字次序。",
+      "用 \"ab\" 和 \"cd\" 逐項寫出結果。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch1-practice-01",
+    "book": "python",
+    "chapter": 1,
+    "number": 1,
+    "page": 32,
+    "source_section": "1.3",
+    "lesson": "py-debugging",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "把語法錯誤、執行時錯誤、語意錯誤各舉一個 Python 3 例子。",
+    "answer": "print(1 + ) 是語法錯誤；1/0 會在求值時發生 ZeroDivisionError；把兩小時三十分寫成 2+30，若期待總分鐘就是語意問題。判斷語意需要先知道人的目標。",
+    "hints": [
+      "先用發生階段區分三種錯誤。",
+      "有沒有完成解析？有沒有執行到出錯行？有沒有得到符合人類目標的結果？",
+      "括號不完整、除以零、時間單位未換算，可各自對應一種情況。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch1-practice-02",
+    "book": "python",
+    "chapter": 1,
+    "number": 2,
+    "page": 31,
+    "source_section": "1.2",
+    "lesson": "py-program",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "兩天通勤 18、27 分鐘。先寫計算步驟，再寫 Python 3 程式。",
+    "answer": "先加總 18+27=45，再除以 2 得 22.5。可寫 day_one=18、day_two=27、mean_minutes=(day_one+day_two)/2、print(mean_minutes)，每個陳述式各一行。單位都要是分鐘，並且只描述這兩天。",
+    "hints": [
+      "先確認兩筆單位及觀察天數。",
+      "計算總分鐘，再除以實際天數；不要用整除。",
+      "先列 total = 18 + 27，再把 total / 2 傳給 print。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch1-practice-03",
+    "book": "python",
+    "chapter": 1,
+    "number": 3,
+    "page": 36,
+    "source_section": "1.5",
+    "lesson": "py-hello",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "要顯示文字 2 + 3，而不是計算結果，應怎麼寫？",
+    "answer": "print(\"2 + 3\")。若去掉引號改為 print(2 + 3)，就會顯示計算結果 5。這是字串內容與運算式的差別。",
+    "hints": [
+      "引號決定裡面是字串還是程式運算。",
+      "比較 print(2 + 3) 和把相同文字放進引號。",
+      "想顯示加號本身，就讓它成為字串內容。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch1-practice-04",
+    "book": "python",
+    "chapter": 1,
+    "number": 4,
+    "page": 29,
+    "source_section": "1.1",
+    "lesson": "py-language",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "請比較互動模式與腳本模式：哪些情況適合各自使用？",
+    "answer": "互動模式適合快速試運算、檢查值與型別；腳本適合保存可重跑的多步驟工作。腳本中的裸運算式不自動顯示結果，需明確 print；IDE 的執行方式也要辨認。",
+    "hints": [
+      "分清一次嘗試與可保存重跑的工作。",
+      "互動視窗自動顯示運算式，腳本通常需要明確 print。",
+      "不把 >>> 及既有輸出貼進 .py；比較保存與重跑的需求。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch2-practice-01",
+    "book": "python",
+    "chapter": 2,
+    "number": 1,
+    "page": 40,
+    "source_section": "2.2",
+    "lesson": "py-variables",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "x=5；y=x*2；x=9；print(y)，輸出是什麼？",
+    "answer": "輸出 10。指定 y 時已算出 5*2=10；後來重新指定 x，不會自動重算 y。再次執行 y=x*2 才變 18。",
+    "hints": [
+      "依序記錄 x 與 y 當下的值。",
+      "y 取得的是指定那一刻的乘法結果，不是永久公式。",
+      "先算 5×2；後來只改 x，檢查有沒有再次指定 y。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch2-practice-02",
+    "book": "python",
+    "chapter": 2,
+    "number": 2,
+    "page": 45,
+    "source_section": "2.7",
+    "lesson": "py-precedence",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "比較 -3 ** 2、(-3) ** 2、2 ** 2 ** 3。",
+    "answer": "依序 −9、9、256。第一個先次方再負號；第二個括號先形成 −3；第三個是 2 ** (2 ** 3)=2**8。",
+    "hints": [
+      "先用括號把結構明確寫出。",
+      "一元負號與次方的順序不同；連續次方由右往左。",
+      "第三項先求 2**3，再把結果作為左側 2 的指數。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch2-practice-03",
+    "book": "python",
+    "chapter": 2,
+    "number": 3,
+    "page": 46,
+    "source_section": "2.8",
+    "lesson": "py-strings",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "label=\"第\"；count=3，如何顯示「第 3 次」而不做字串與整數的 +？",
+    "answer": "可寫 print(label, count, \"次\")，利用 print 的多引數及預設空白，得到「第 3 次」。\"第\" + 3 會型別不合；這批不要求先學完整格式化語法。",
+    "hints": [
+      "print 可以接收多個引數。",
+      "把字串、整數、字串分開，用逗號分隔，不使用字串＋整數。",
+      "print 預設在各引數間插入一個空白，想想三個引數各是什麼。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  },
+  {
+    "id": "py-ch2-practice-04",
+    "book": "python",
+    "chapter": 2,
+    "number": 4,
+    "page": 45,
+    "source_section": "2.6",
+    "lesson": "py-operators",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "sources": [
+      "thinkcspy",
+      "python3-reference"
+    ],
+    "prompt": "通勤 25、26 分鐘，為什麼 (25+26)//2 不適合作為精確的算術平均？",
+    "answer": "整除得到 25，已向下取整。一般除法 (25+26)/2 得 25.5；算術平均需要保留這個小數。這是 Python 運算與統計定義的連結，不能為了整數外觀改變目標。",
+    "hints": [
+      "算術平均需要保留可能的小數。",
+      "先求 25＋26，再比較 /2 和 //2。",
+      "51 除以 2 的一般結果有小數；向下取整會改變統計目標。"
+    ],
+    "lab": null,
+    "figure": null,
+    "mode": "box"
+  }
+]

@@ -1,0 +1,754 @@
+[
+  {
+    "id": "statistics-check",
+    "lesson": "statistics",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "店家收入與氣溫同時上升，能直接說氣溫造成收入上升嗎？",
+    "hints": [
+      "先回想「統計在回答什麼問題？」的定義，以及它允許哪種比較。",
+      "有數字不代表有因果證據。百分比必須說清楚分母，且「增加 30%」與「增加 30 個百分點」不同。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "不能。這是關聯觀察，還要考慮假日、人潮、價格、促銷等因素，以及比較設計。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "importance-check",
+    "lesson": "importance",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "看到「80% 的學員進步」，您最先想問什麼？",
+    "hints": [
+      "先回想「為什麼需要統計素養？」的定義，以及它允許哪種比較。",
+      "樣本多只能減少某些隨機波動，不能自動消除選擇偏差。權威、漂亮圖表與小數位數也不是品質保證。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "至少問：進步怎麼定義、分母是哪些學員、總人數、比較期間，以及有沒有未納入的人。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "descriptive-check",
+    "lesson": "descriptive",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "用本週五天的紀錄，說明「本週最長通勤為 64 分鐘」，屬於哪一類？",
+    "hints": [
+      "先回想「描述統計：先把眼前資料說清楚」的定義，以及它允許哪種比較。",
+      "平均數不是大多數人的實際數值，也不保證資料集中在附近。先確認單位與期間，不把不同定義的資料混加。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "描述統計；結論只涵蓋已記錄的這五天。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "inference-check",
+    "lesson": "inference",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "把已報名的學生抽籤分到 A、B 讀書法，是隨機抽樣還是隨機分派？",
+    "hints": [
+      "先回想「樣本如何支持對母體的推論？」的定義，以及它允許哪種比較。",
+      "大樣本不會修好抽樣框漏人。每人入樣機率相同也不單獨保證每組樣本等機率；不要把兩個條件混為一談。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "隨機分派。若報名者原本是自願參加，這並沒有同時完成母體的隨機抽樣。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "variables-check",
+    "lesson": "variables",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "把身高記到整公分，身高本身就成為離散變項嗎？",
+    "hints": [
+      "先回想「變項：您到底量了什麼？」的定義，以及它允許哪種比較。",
+      "數字編碼不等於量化。電影一到七分是有順序的評級，不能未說明就假定每一分的心理差距相同。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "不會。原本的身高是連續量，紀錄經過取整；測量精度與變項性質須分開。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "percentiles-check",
+    "lesson": "percentiles",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "上述 8 筆數據，P75 的位置與數值各是多少？",
+    "hints": [
+      "先回想「百分位數：位置，不是答對率」的定義，以及它允許哪種比較。",
+      "百分位數是值；百分位排名是位置比例。不同軟體的四分位數可能因插值法不同而不一致，不一定算錯。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "位置 0.75×9＝6.75；從第 6 筆 11 往第 7 筆 13 走 0.75，得到 12.5。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "measurement-check",
+    "lesson": "measurement",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "攝氏 30 度是攝氏 15 度的兩倍溫度嗎？",
+    "hints": [
+      "先回想「測量與四種尺度：數字允許哪些比較？」的定義，以及它允許哪種比較。",
+      "有自然零點的計數分數，也不代表背後能力具有比率意義。尺度是測量規則的特性，不只是資料看起來像整數還是小數。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "不能如此解讀。攝氏是等距尺度，零點不是無熱能；可比較差值，不能直接用比值表達熱的倍數。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "distributions-check",
+    "lesson": "distributions",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "多數等候時間很短，少數極長，通常會往哪邊拖尾？",
+    "hints": [
+      "先回想「分布：把每個值與出現機會連起來」的定義，以及它允許哪種比較。",
+      "對理想連續模型，精確單點的機率為零，不表示附近區間不可能發生。實際四捨五入到整秒的紀錄，某個記錄值仍可有正的出現比例。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "右邊，稱右偏或正偏；依據是長等待時間在數線右側。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "summation-check",
+    "lesson": "summation",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "1、2、4 的 ΣX² 與 (ΣX)² 分別是多少？",
+    "hints": [
+      "先回想「看懂 Σ：把計算攤開來」的定義，以及它允許哪種比較。",
+      "Σ 不是乘法符號，ΣX² 也不是把總和平方。加總的上下限要確認，缺值不能隨意當零。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "前者 1＋4＋16＝21；後者 (1＋2＋4)²＝49。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "linear-check",
+    "lesson": "linear",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "Y＝3X＋16 是本書的線性轉換嗎？X＝20 時 Y 是多少？",
+    "hints": [
+      "先回想「線性轉換：換單位與移動零點」的定義，以及它允許哪種比較。",
+      "同一公式的平方與開根號雖然有規則，仍是非線性。負倍數下標準差要乘絕對值，不能算出負的離散程度。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "是；a＝16、b＝3，Y＝76。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "logarithms-check",
+    "lesson": "logarithms",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "log₁₀(1,000) 是多少？log₁₀(0.1) 呢？",
+    "hints": [
+      "先回想「對數：把倍數關係改成加法」的定義，以及它允許哪種比較。",
+      "log(a＋b) 通常不等於 log(a)＋log(b)。對數圖的等距通常代表等比，讀圖時須先看座標尺度。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "分別是 3 與 −1，因為 10³＝1,000，10⁻¹＝0.1。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "literacy-one-check",
+    "lesson": "literacy-one",
+    "chapter": 1,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "兩人的量表分數相差兩倍，能直接說心理特質相差兩倍嗎？",
+    "hints": [
+      "先回想「章末閱讀：分數的倍數不是能力的倍數」的定義，以及它允許哪種比較。",
+      "分數差異可描述；把它擴大解釋成能力差異時，要提出額外依據。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "不能；須確認量表零點與單位是否支持比率解釋，並有對潛在特質的測量證據。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "qualitative-graphs-check",
+    "lesson": "qualitative-graphs",
+    "chapter": 2,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "A 班 10/20 人搭車，B 班 15/50 人搭車，哪班比例較高？",
+    "hints": [
+      "先回想「類別資料怎麼畫，才容易比較？」的定義，以及它允許哪種比較。",
+      "圖案高 6 倍又寬 6 倍，面積是 36 倍，不是 6 倍。類別沒有自然次序時，連線會暗示不存在的連續關係。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "A 班 50%，B 班 30%。B 人數較多，但比例較低；圖上應標示分母。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "quantitative-graphs-check",
+    "lesson": "quantitative-graphs",
+    "chapter": 2,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "只剩中位數與四分位數，可以還原每一筆資料嗎？",
+    "hints": [
+      "先回想「量化資料：先決定您想看什麼」的定義，以及它允許哪種比較。",
+      "圖形只是資訊的選擇，不能讓抽樣偏差消失。把一張圖換顏色也不會增加證據。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "不能；許多不同的資料集會有相同摘要。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "stem-leaf-check",
+    "lesson": "stem-leaf",
+    "chapter": 2,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "鍵值 3｜7＝37 分鐘，圖中 2｜0 0 8 表示什麼？",
+    "hints": [
+      "先回想「莖葉圖：保留數字，也看見形狀」的定義，以及它允許哪種比較。",
+      "葉的順序和重複次數都有意義。負的小數不能省略符號；−0｜5 若鍵值如此定義，代表 −0.5，不是 +0.5。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "20、20、28 分鐘，三筆觀察；兩個零是兩筆不同的 20。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "histograms-check",
+    "lesson": "histograms",
+    "chapter": 2,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "使用 [10,20)、[20,30]，數值 20 放哪一組？",
+    "hints": [
+      "先回想「直方圖：分箱會改變您看見的形狀」的定義，以及它允許哪種比較。",
+      "空箱有意義，不應刪去後把兩側貼在一起。最高的箱是眾數組，不保證組中點就是精確的原始眾數。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "第二組。依左閉右開規則，它不屬於第一組；最後一組包含右端。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "frequency-polygons-check",
+    "lesson": "frequency-polygons",
+    "chapter": 2,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "頻數為 2、5、3，累積相對次數依序是多少？",
+    "hints": [
+      "先回想「次數多邊形與累積分布」的定義，以及它允許哪種比較。",
+      "累積曲線下降通常代表定義或計算有問題。兩組曲線不同是分布描述，仍不足以直接下因果結論。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "0.2、0.7、1.0；分母是總共 10 筆。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "boxplots-check",
+    "lesson": "boxplots",
+    "chapter": 2,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "Q1＝10、Q3＝14，內圍籬上端是多少？若資料最大值為 19，鬚會畫到 20 嗎？",
+    "hints": [
+      "先回想「盒鬚圖：箱子、圍籬與鬚各代表什麼？」的定義，以及它允許哪種比較。",
+      "鬚不一定是最小最大；離群不等於刪除。平均大於中位數常見於右偏，但不是所有分布都能憑兩個數字確定形狀。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "IQR＝4，上端 20；鬚只到實際觀察的最大值 19，不畫到不存在的 20。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "bar-charts-check",
+    "lesson": "bar-charts",
+    "chapter": 2,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "平均時間長條圖能顯示每組是否有極端值嗎？",
+    "hints": [
+      "先回想「長條圖：先讀縱軸，再比較高度」的定義，以及它允許哪種比較。",
+      "長條等高只表示圖上那個摘要相同，不代表兩群沒有差異。百分比變化應交代起訖時間與分母。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "通常不能；需要原始點、盒鬚圖或其他分布圖補充。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "line-graphs-check",
+    "lesson": "line-graphs",
+    "chapter": 2,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "比較九個國家的平均睡眠時間，適合任意排序後連成線嗎？",
+    "hints": [
+      "先回想「折線圖：連線暗示了什麼？」的定義，以及它允許哪種比較。",
+      "縱軸相同不表示兩種變項定義相同；把「失業人數」寫成「本季失業增加人數」就是把存量換成流量。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "不適合。國家是名目類別，連線製造不存在的連續順序；改用點圖或長條。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "dot-plots-check",
+    "lesson": "dot-plots",
+    "chapter": 2,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "同一類別的一個點標在 500 人處，是否代表只有一個樣本？",
+    "hints": [
+      "先回想「點圖：一個點究竟代表什麼？」的定義，以及它允許哪種比較。",
+      "jitter 的小幅橫向位移通常只為顯示重疊，不應把那個位移當實際測量差異。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "不一定；若是摘要點圖，位置 500 表示該類 500 人，而非一人。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "graph-literacy-check",
+    "lesson": "graph-literacy",
+    "chapter": 2,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "資料日期間隔為 1 個月和 6 個月，能畫成等距又解讀斜率嗎？",
+    "hints": [
+      "先回想「章末閱讀：圖表也會改寫故事」的定義，以及它允許哪種比較。",
+      "折線圖不必一律從零起算，但需讓刻度清楚；長條圖因以長度比較，更需要零基線。兩種圖不能套同一口訣。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "不能。若要用斜率表示每單位時間的變化，橫軸應按實際時間間距。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "central-tendency-check",
+    "lesson": "central-tendency",
+    "chapter": 3,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "距離 10 比距離 2 大 5 倍，平方後兩者相差幾倍？",
+    "hints": [
+      "先回想「中心不是只有一種定義」的定義，以及它允許哪種比較。",
+      "中心不一定是最小值與最大值的中點，也不一定是資料實際出現過的數值。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "100÷4＝25 倍。平方損失更重視遠離中心的觀察值。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "center-measures-check",
+    "lesson": "center-measures",
+    "chapter": 3,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "資料 1、1、2、4、12，平均、中位數與眾數各為何？",
+    "hints": [
+      "先回想「平均數、中位數、眾數各怎麼算？」的定義，以及它允許哪種比較。",
+      "中位數一定要先排序。把平均叫「大多數人」會誤導；眾數也不一定是占超過一半的值。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "平均 20÷5＝4，中位數 2，眾數 1。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "mean-median-check",
+    "lesson": "mean-median",
+    "chapter": 3,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "資料 2、3、4、5、51，把 51 改成 101，平均與中位數如何變？",
+    "hints": [
+      "先回想「為什麼平均怕極端值，中位數比較穩？」的定義，以及它允許哪種比較。",
+      "穩健不等於完全不變，若中間位置的值改變，中位數照樣會變。不要看到平均大於中位數就當作右偏的嚴格證明。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "總和增加 50，平均增加 50÷5＝10；排序中間的 4 不變，所以中位數不變。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "additional-centers-check",
+    "lesson": "additional-centers",
+    "chapter": 3,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "Q1＝10、Q2＝14、Q3＝18，三均數是多少？",
+    "hints": [
+      "先回想「進階：三均數、幾何平均與截尾平均」的定義，以及它允許哪種比較。",
+      "幾何平均一般要求正值；報酬率須先加 1。截尾是事先訂規則的穩健摘要，不是挑掉不喜歡的結果。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "(10＋2×14＋18)÷4＝14。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "compare-centers-check",
+    "lesson": "compare-centers",
+    "chapter": 3,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "為什麼房價同時報平均與中位數有幫助？",
+    "hints": [
+      "先回想「別只問哪個最好：中心要配合問題」的定義，以及它允許哪種比較。",
+      "同一資料報平均或中位數不一定有人作假；要看問題與是否故意隱去其他重要資訊。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "可同時看總額分攤和排序中間的位置；差距也提示高價尾端的影響，仍應配合分布與樣本定義。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "variability-check",
+    "lesson": "variability",
+    "chapter": 3,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "1、2、4、5 的樣本變異數是 3.333，樣本標準差是多少？",
+    "hints": [
+      "先回想「離散程度：同樣平均，可能完全不同」的定義，以及它允許哪種比較。",
+      "n−1 不是每一種資料結構都通用的魔法修正。標準差受極端值影響，且不能把不同單位的 SD 直接比較成「哪個風險更大」。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "√(10÷3)≈1.826，單位與原資料相同。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "shape-check",
+    "lesson": "shape",
+    "chapter": 3,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "軟體 A 說峰度 3，軟體 B 說 0，一定矛盾嗎？",
+    "hints": [
+      "先回想「進階：偏態與峰度怎麼量？」的定義，以及它允許哪種比較。",
+      "峰度不是只看中央峰的尖度；相同峰度可能有不同形狀。平均與中位數的相對大小是線索，不是所有分布的嚴格判定。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "不一定。A 可能用 Pearson 峰度，B 用減 3 的超額峰度；還要核對樣本修正方法。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "transform-effects-check",
+    "lesson": "transform-effects",
+    "chapter": 3,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "每筆分鐘數都乘 60 變秒，標準差與變異數各乘多少？",
+    "hints": [
+      "先回想「轉換之後，平均與標準差怎麼變？」的定義，以及它允許哪種比較。",
+      "標準差不能乘 b²，變異數也不能只乘 b。先想距離放大幾倍，再想是否已平方。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "SD 乘 60，變異數乘 3,600；相加常數不影響兩者。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "variance-sum-check",
+    "lesson": "variance-sum",
+    "chapter": 3,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "X、Y 獨立，變異數為 2 與 5，X−Y 的變異數是 −3 嗎？",
+    "hints": [
+      "先回想「進階：相加的變異數，何時也能相加？」的定義，以及它允許哪種比較。",
+      "同一群人有兩次測量，不代表兩次獨立；不相關也不代表一般情況下獨立。變異數相加與原始值相加是不同層次。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "不是，是 2＋5＝7；減去隨機量仍會增加不確定性。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "literacy-three-check",
+    "lesson": "literacy-three",
+    "chapter": 3,
+    "status": "draft",
+    "origin": "project-original",
+    "prompt": "對方只報平均收入，您可以要求哪兩種補充資訊？",
+    "hints": [
+      "先回想「章末閱讀：為什麼收入用平均，年齡用中位數？」的定義，以及它允許哪種比較。",
+      "「可能的宣傳動機」屬推論，不是已查核事實。平均高於中位數也不能獨自證明分布只有一個右尾。",
+      "沿著「一起算／一起想」的做法，寫出中間步驟或比較依據。"
+    ],
+    "answer": "例如中位數與分布圖，也可加樣本數、資料來源、期間與收入定義。",
+    "book": "online-statistics"
+  },
+  {
+    "id": "py-language-check",
+    "book": "python",
+    "chapter": 1,
+    "lesson": "py-language",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "只把 2 + 3 放在 .py 腳本中，是否一定會顯示 5？",
+    "answer": "不會。它會計算該運算式，但一般腳本不會像互動視窗一樣自動顯示結果；請使用 print(2 + 3)。",
+    "hints": [
+      "回想「Python 如何把想法變成可執行的指令？」的定義。",
+      "高階不表示一定較快或完全不需轉換。原書的 Python 2 啟動畫面是歷史版本，請勿照它安裝舊版。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-program-check",
+    "book": "python",
+    "chapter": 1,
+    "lesson": "py-program",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "算兩天通勤平均之前，為什麼要確認兩筆都使用分鐘？",
+    "answer": "因為加總需要可比較的同一單位。若一筆是秒、一筆是分鐘，程式仍可能執行，數學意義卻錯了。",
+    "hints": [
+      "回想「程式與演算法：把大問題拆成小步驟」的定義。",
+      "把程式順利跑完，不能當成演算法適合問題或推論正確的證明。這一節提到條件與重複，不代表這批已教完整語法。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-debugging-check",
+    "book": "python",
+    "chapter": 1,
+    "lesson": "py-debugging",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "輸出 32，原本想算兩小時三十分的分鐘數，程式沒有報錯。這是哪種問題？",
+    "answer": "是語意／邏輯問題。程式照 2＋30 計算，但目標需要 2×60＋30＝150。",
+    "hints": [
+      "回想「除錯：分清語法、執行與語意問題」的定義。",
+      "沒有紅字不代表正確。也不要把原書對早期簡單程式「執行時錯誤較少」的說明，當成 Python 不會在執行時失敗。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-formal-language-check",
+    "book": "python",
+    "chapter": 1,
+    "lesson": "py-formal-language",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "2 + * 3 的符號都看過，為什麼仍然不能執行？",
+    "answer": "因為符號排列不符合運算式結構：+ 後面需要合法的運算元，不能直接接這樣的 *。",
+    "hints": [
+      "回想「形式語言：符號合法與排列合法是兩回事」的定義。",
+      "人類看得懂意圖，不代表程式語法合法；語法合法，也不保證計算目標正確。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-hello-check",
+    "book": "python",
+    "chapter": 1,
+    "lesson": "py-hello",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "print(\"5 + 2\") 會顯示 7 嗎？",
+    "answer": "不會，它顯示文字 5 + 2。引號讓裡面成為字串，而不是要計算的加法。",
+    "hints": [
+      "回想「第一個程式：讓結果顯示出來」的定義。",
+      "print 是把內容顯示到輸出，不代表一定送到印表機。Python 3 的 print 是函式，不應照原書把它列為硬關鍵字。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-glossary-one-check",
+    "book": "python",
+    "chapter": 1,
+    "lesson": "py-glossary-one",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "演算法與 .py 檔案可以視為完全相同的東西嗎？",
+    "answer": "不能。演算法是解題步驟；.py 檔案是某個 Python 實作的文字載體，同一演算法可以有多種實作。",
+    "hints": [
+      "回想「第 1 章名詞整理：把概念放回工作流程」的定義。",
+      "「可執行檔就是所有目的碼」只是入門簡化；目的碼可能還要連結。Python 虛擬機位元碼也不要直接當成 CPU 原生機器碼。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-types-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-types",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "3、3.0、\"3\" 的型別分別是什麼？",
+    "answer": "依序是 int、float、str。數值外觀相似，不代表型別或可用操作相同。",
+    "hints": [
+      "回想「值與型別：看起來像數字，不一定能相加」的定義。",
+      "float 不等於精確的小數。`\"15\" + 2` 不會自動變成 17；型別轉換將在後續內容另教。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-variables-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-variables",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "x＝2、y＝x＋1，接著 x＝10，y 會自動變成 11 嗎？",
+    "answer": "不會。y 仍為 3；重新執行 y = x + 1 才會變成 11。",
+    "hints": [
+      "回想「變數是名稱與值的關聯，不是永遠不變的公式」的定義。",
+      "指定不是動態試算表公式，也不是建立永久約束。統計變項描述對象特徵；Python 名稱參照值，兩者可以連結但不能當同一定義。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-names-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-names",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "2_count 與 _count2 哪個可以作一般變數名稱？",
+    "answer": "_count2 可以；2_count 以數字開始，不符合一般識別名稱規則。",
+    "hints": [
+      "回想「名稱與關鍵字：讓程式可讀，也符合規則」的定義。",
+      "不要拿舊書的關鍵字數量判斷目前版本。soft keyword 是特定語境保留，與一般硬關鍵字不同；本批不要求背完整清單。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-statements-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-statements",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "執行 x = 2 後畫面沒字，是否代表 x 沒有值？",
+    "answer": "不是。指定式已把名稱綁到 2；可以用 print(x) 或在互動模式求值 x 查看。",
+    "hints": [
+      "回想「陳述式：狀態改變，不一定有輸出」的定義。",
+      "每行不必都有輸出。以為指定式會顯示結果，常使初學者誤以為程式沒反應；一般指定式本身也不能當作一般算式塞進 print()。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-expressions-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-expressions",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "在一般 .py 裡單獨寫 1 / 0，沒有 print，就不會發生錯誤嗎？",
+    "answer": "仍會發生 ZeroDivisionError，因為運算式還是會求值；沒有 print 只代表沒有那個明確輸出動作。",
+    "hints": [
+      "回想「求值與顯示：互動視窗和腳本為什麼不同？」的定義。",
+      "求值不等於輸出。相同程式在 IDE 的選取執行視窗與完整腳本執行，顯示行為也可能不同，先確認執行方式。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-operators-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-operators",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "Python 3 的 7 / 2、7 // 2、-7 // 2 分別是多少？",
+    "answer": "分別是 3.5、3、−4。最後一項是向下取整到 −4，不是截斷為 −3。",
+    "hints": [
+      "回想「運算子與除法：先問結果的型別」的定義。",
+      "`//` 不保證所有型別組合都回傳 int；例如 7.0//3 是 2.0。這裡的 int 結果來自兩個整數運算元。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-precedence-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-precedence",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "2 ** 3 ** 2 和 (2 ** 3) ** 2 的值相同嗎？",
+    "answer": "不同。前者 2**9＝512，後者 8**2＝64。",
+    "hints": [
+      "回想「優先順序：次方是重要例外」的定義。",
+      "PEMDAS 只是口訣，不能取代 Python 的完整結合規則；「一律由左往右」會把連續次方算錯。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-strings-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-strings",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "\"A\" + \"B\" 和 \"B\" + \"A\" 相同嗎？這告訴您哪個數學類比有限？",
+    "answer": "不同，依序是 AB 和 BA；一般字串串接不符合數字加法的交換律。",
+    "hints": [
+      "回想「字串運算：串接、重複與保留空白」的定義。",
+      "\"15\"＋2 會遇到型別錯誤；\"15\"＋\"2\" 是 152，不是 17。字串在本章的操作不會自動轉成數字。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-composition-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-composition",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "minutes = minutes + 1 應怎麼讀，為什麼不是數學上的矛盾？",
+    "answer": "先讀取舊的 minutes，加 1 求出新值，再重新綁定名稱；它是順序更新，不是永遠成立的等式。",
+    "hints": [
+      "回想「組合：先求右側的值，再指定或輸出」的定義。",
+      "`minutes + 1 = hours` 不能表達一般指定；若想把 minutes 增加 1，寫 minutes = minutes + 1。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-comments-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-comments",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "print(\"# hi\") 的 # 後面會被忽略嗎？",
+    "answer": "不會。# 位於字串內，會顯示成 # hi；它不是註解起點。",
+    "hints": [
+      "回想「註解：說明意圖，也要跟程式一起更新」的定義。",
+      "把註解寫成「一定得到正確結果」不會增加正確性；程式改了，過時的註解反而可能誤導。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  },
+  {
+    "id": "py-glossary-two-check",
+    "book": "python",
+    "chapter": 2,
+    "lesson": "py-glossary-two",
+    "status": "draft",
+    "origin": "project-original",
+    "license": "GFDL-1.1-or-later",
+    "prompt": "想計算 2、3 的算術平均，應選 / 還是 //？",
+    "answer": "用 (2 + 3) / 2 得 2.5。若用 // 得 2，已換成向下取整，沒有保留算術平均。",
+    "hints": [
+      "回想「第 2 章名詞整理：從值走到可讀的程式」的定義。",
+      "知道詞彙的中譯不等於會追蹤執行。請試著指出某個範例每一行的狀態與輸出，而不只背定義。",
+      "先寫出當下值、型別與執行順序，再比較預期與實際結果。"
+    ]
+  }
+]

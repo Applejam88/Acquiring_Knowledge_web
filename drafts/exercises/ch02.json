@@ -1,0 +1,685 @@
+[
+  {
+    "id": "ch2-q01",
+    "chapter": 2,
+    "number": 1,
+    "page": 116,
+    "lesson": "quantitative-graphs",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "各舉出適合量化變項與質性變項的圖。",
+    "answer": "量化：莖葉圖、直方圖、次數多邊形、盒鬚圖、原始點圖。質性：次數長條圖、圓餅圖、類別摘要點圖。折線適合有意義次序的橫軸，不適合任意名目類別；選圖仍要看研究問題與樣本大小。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "先分質性類別和量化數值。",
+      "有沒有自然數線，會影響能不能用直方、盒鬚或折線。",
+      "小樣本原始點／莖葉保留個值；類別長條／圓餅比較次數或比例。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q02",
+    "chapter": 2,
+    "number": 2,
+    "page": 116,
+    "lesson": "frequency-polygons",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "附圖的次數多邊形，最常見分數大約在哪裡？",
+    "answer": "最高點約在 85 分附近，因此最常見的是以 85 為組中點的區間。這是分組眾數的位置，不能從圖斷言原始資料某一個精確分數的出現次數最高。",
+    "lab": null,
+    "figure": "ch2-q02",
+    "mode": "box",
+    "hints": [
+      "找多邊形最高點對應的橫軸位置。",
+      "縱軸是頻數，最高點代表最常見的組。",
+      "橫軸每次跳 10，最高點在 75 和 95 中間；這仍是組中點近似。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q03",
+    "chapter": 2,
+    "number": 3,
+    "page": 116,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "用三組西洋棋記憶分數畫並排盒鬚圖，比較群組差異。",
+    "answer": "先各組排序、計 Q1／中位數／Q3，再以共同數軸畫箱與 1.5IQR 規則的鬚。\n\n非棋手：n＝10，平均 33.040，中位數 32.600，樣本 SD 8.033，Q1 25.225，Q3 40.575，IQR 15.350\n\n初學者：n＝10，平均 46.790，中位數 48.400，樣本 SD 9.031，Q1 38.600，Q3 55.750，IQR 17.150\n\n競賽棋手：n＝10，平均 63.890，中位數 64.600，樣本 SD 15.621，Q1 49.800，Q3 77.000，IQR 27.200\n\n競賽棋手中心較高，且散布較大；初學者居中。這些圖描述此資料，並不自行排除既有能力等差異。可用下方數據重畫。",
+    "lab": "chess",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "每一組分開算四分位，再用共同尺度畫。",
+      "比較中位數位置與 IQR 箱長。",
+      "題目三組中心逐漸右移，但同時要查看競賽組是否也較分散。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q04",
+    "chapter": 2,
+    "number": 4,
+    "page": 117,
+    "lesson": "stem-leaf",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "直方圖和莖葉圖之間，哪些因素影響選擇？",
+    "answer": "小樣本、希望讀回個別值時適合莖葉圖；大樣本希望看整體形狀時，直方圖較簡潔。還需考慮精度、數值跨度與負值；莖葉若取整會失去精度，直方則會失去箱內細節。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "想想您是否需要讀回個別值。",
+      "比較小樣本與大樣本時兩種圖的可讀性。",
+      "莖葉保留處理後的數字，直方保留分箱形狀；兩者會失去不同細節。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q05",
+    "chapter": 2,
+    "number": 5,
+    "page": 117,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "盒鬚圖上下箱界之間，大約有幾成資料？",
+    "answer": "Q1 到 Q3 對應中央約 50%。有重複值與有限樣本插值時，落在包含兩端的閉區間內的實際筆數不必恰好 50%；不要用「一定正好一半筆數」過度解釋。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "箱子界線是 P25 和 P75。",
+      "比較兩個百分位的差。",
+      "75%−25% 表示中央的比例範圍，重複值會影響實際含端點筆數。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q06",
+    "chapter": 2,
+    "number": 6,
+    "page": 117,
+    "lesson": "line-graphs",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "比較九個國家的每晚睡眠時數，任意國家順序的折線圖適合嗎？",
+    "answer": "不適合。國家是名目類別，線段與斜率沒有自然順序的意義。若是各國摘要，可用排序點圖或長條；若有各國個別資料，可用並排盒鬚圖呈現散布。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "判斷國家是否有自然的數線次序。",
+      "連線會暗示相鄰點間的連續變化。",
+      "若任意換國家順序就改變圖形趨勢，這個趨勢便沒有原本的資料意義。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q07",
+    "chapter": 2,
+    "number": 7,
+    "page": 117,
+    "lesson": "qualitative-graphs",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "眼色次數：棕 11、藍 10、綠 4、灰 1。列相對次數，並構想圓餅、水平與垂直長條。",
+    "answer": "總數 26。比例依序為 42.31%、38.46%、15.38%、3.85%；圓餅角度約 152.31°、138.46°、55.38°、13.85°。長條使用同一個零基線，長度各為 11、10、4、1；換方向不改變數據。下方可切換圖形。",
+    "lab": "eye",
+    "figure": null,
+    "mode": "bar",
+    "hints": [
+      "先算四類次數的總和。",
+      "每類比例＝次數／總數，扇形角度＝比例×360°。",
+      "總數是 26，先算棕眼的 11/26，再用相同方式處理其他三類。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q08",
+    "chapter": 2,
+    "number": 8,
+    "page": 118,
+    "lesson": "graph-literacy",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "觀察汽水偏好圖，可以怎麼改善？",
+    "answer": "改成平面圖、從零起算長條、清楚區分兒童與成人，標明縱軸單位及每組分母。原題文字只寫 130 adults and kids，不能擅自確定是總共 130 或各組各 130；圖中數字也應與資料表核對，不從透視柱高硬猜精確值。若組別人數不同，應比較比例。",
+    "lab": null,
+    "figure": "ch2-q08",
+    "mode": "box",
+    "hints": [
+      "看基線、透視、單位與組別區分。",
+      "三維柱體和從 20 起算的縱軸會如何影響長度比較？",
+      "還要問 130 的分母到底是每組還是全部，不能只按外觀猜原始表。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q09",
+    "chapter": 2,
+    "number": 9,
+    "page": 118,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "附圖 A、B、C 的盒鬚圖，哪個明顯正偏，哪個明顯負偏？",
+    "answer": "B 有向上的長尾與高端極端點，對應正偏；C 低端尾巴與極端點較突出，對應負偏。A 較接近對稱。這是圖形線索，並非僅由中位數線的位置就能對所有資料作嚴格證明。",
+    "lab": null,
+    "figure": "ch2-q09",
+    "mode": "box",
+    "hints": [
+      "把盒鬚的上下位置對回數值大小。",
+      "較高端的長尾對應正方向，低端對應負方向。",
+      "B 有上方極端點，C 有下方極端點，請判斷尾巴的方向。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q10",
+    "chapter": 2,
+    "number": 10,
+    "page": 119,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "Anger-Out 依性別畫並排盒鬚圖與背對背莖葉圖。",
+    "answer": "將 Gender＝1 和 2 分開，兩組用同一數軸。背對背莖葉用十位作莖、個位作葉，保留重複分數。\n\n男性：n＝30，平均 16.567，中位數 16.000，樣本 SD 4.360，Q1 13.500，Q3 18.250，IQR 4.750\n\n女性：n＝48，平均 15.771，中位數 15.000，樣本 SD 4.142，Q1 13.000，Q3 18.000，IQR 5.000\n\n男性的中心在此樣本較高，但兩組重疊甚多。這是自陳資料的組間描述，不能單憑圖推論因果。",
+    "lab": "am-Anger-Out-gender",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "先按 Gender 分成兩組。",
+      "盒鬚看四分位；莖葉保留每個分數的重複次數。",
+      "用同一組莖或共同數軸，才不會把不同刻度看成群組差距。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q11",
+    "chapter": 2,
+    "number": 11,
+    "page": 119,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "Anger-In 依運動參與狀態畫並排盒鬚圖。",
+    "answer": "用相同四分位算法，比較中位數、IQR 與個別點。\n\n運動參與者：n＝25，平均 16.680，中位數 17.000，樣本 SD 3.682，Q1 14.000，Q3 19.000，IQR 5.000\n\n非運動參與者：n＝53，平均 19.472，中位數 20.000，樣本 SD 4.886，Q1 15.500，Q3 22.000，IQR 6.500\n\n非運動參與者的中位數較高，兩群仍有重疊；各組人數不同，箱寬在本程式固定，不表示樣本數相同。",
+    "lab": "am-Anger-In-sports",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "先按 Sports 分組，確認不是用 Gender。",
+      "各組求中位數與 Q1/Q3，再比較箱子。",
+      "組別人數不同不妨礙比較，但要標 n，並保留重疊資訊。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q12",
+    "chapter": 2,
+    "number": 12,
+    "page": 119,
+    "lesson": "histograms",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "畫 Control-Out 分數的直方圖。",
+    "answer": "先確認分數欄，選等寬箱並交代邊界；總次數應為 78。改變分箱數比較形狀是否穩定，不能只選看起來最符合預期的一張。\n\nControl-Out：n＝78，平均 23.692，中位數 24.000，樣本 SD 4.688，Q1 20.750，Q3 27.250，IQR 6.500",
+    "lab": "am-co-all",
+    "figure": null,
+    "mode": "hist",
+    "hints": [
+      "取 Control-Out 這一欄，不要取 Control-In。",
+      "選等寬區間並固定邊界規則。",
+      "各箱次數相加應回到 78；試幾種分箱，確認主要形狀是否穩定。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q13",
+    "chapter": 2,
+    "number": 13,
+    "page": 119,
+    "lesson": "bar-charts",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "以長條比較兩組 Control-In 平均，還有什麼更好的呈現？",
+    "answer": "各組平均作兩根長條，基線從零開始。\n\n運動參與者：n＝25，平均 24.320，中位數 24.000，樣本 SD 4.525，Q1 22.500，Q3 28.000，IQR 5.500\n\n非運動參與者：n＝53，平均 20.849，中位數 21.000，樣本 SD 4.777，Q1 18.000，Q3 24.000，IQR 6.000\n\n改用並排盒鬚圖加個別點可看到散布、重疊與極端值，避免只看平均的差距。下方可切換「平均長條」和「盒鬚圖」。",
+    "lab": "am-Control-In-sports",
+    "figure": null,
+    "mode": "bar",
+    "hints": [
+      "一根平均長條只保留一個統計量。",
+      "想想哪些不同資料可產生相同平均。",
+      "切換盒鬚與原始點，查看兩組的散布、重疊和極端值。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q14",
+    "chapter": 2,
+    "number": 14,
+    "page": 120,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-angry_moods"
+    ],
+    "prompt": "Anger Expression 依運動參與畫盒鬚圖，有離群值嗎？哪組表達較多憤怒？",
+    "answer": "分組後比較中心，並按 Q1−1.5IQR、Q3＋1.5IQR 檢查，而不是用肉眼任意圈點。\n\n運動參與者：n＝25，平均 30.960，中位數 30.000，樣本 SD 10.538，Q1 24.000，Q3 40.000，IQR 16.000\n\n非運動參與者：n＝53，平均 39.849，中位數 39.000，樣本 SD 13.074，Q1 31.500，Q3 49.000，IQR 17.500\n\n運動參與者：依本專案四分位算法，沒有內圍籬外值；非運動參與者：依本專案四分位算法，沒有內圍籬外值。 非運動參與者中心較高，這是本樣本的自陳指標，不是已排除混淆的效果。",
+    "lab": "am-Anger_Expression-sports",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "使用 AE 指標並按 Sports 分組。",
+      "離群定義用 Q1−1.5IQR 與 Q3＋1.5IQR。",
+      "先逐組計圍籬再標點；比較整群中心，不用單一最大值決定哪組較高。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q15",
+    "chapter": 2,
+    "number": 15,
+    "page": 120,
+    "lesson": "histograms",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-flatulence"
+    ],
+    "prompt": "畫 Flatulence 案例 perday 的直方圖。",
+    "answer": "作者網頁說有 35 人，但提供的 TXT 有 34 筆完整資料。本教材按 34 筆計算，這個落差已記錄，不補造第 35 人。每日次數是離散計數，可用整數置中的箱，觀察右端 10、12 等較大值。\n\n每日次數（34 筆）：n＝34，平均 3.824，中位數 3.000，樣本 SD 2.918，Q1 2.000，Q3 5.000，IQR 3.000",
+    "lab": "flat-day",
+    "figure": null,
+    "mode": "hist",
+    "hints": [
+      "確認 perday 是離散次數。",
+      "先核對資料筆數，再選適合整數的分箱。",
+      "TXT 有 34 列；看較大的 10、12 是否把右端拖長。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q16",
+    "chapter": 2,
+    "number": 16,
+    "page": 120,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-flatulence"
+    ],
+    "prompt": "依性別畫 howlong 盒鬚圖；為什麼有時看不到 Q1 線？",
+    "answer": "howlong 的單位是年，不是秒。\n\n男性（年）：n＝17，平均 0.762，中位數 0.500，樣本 SD 0.654，Q1 0.500，Q3 1.000，IQR 0.500\n\n女性（年）：n＝17，平均 0.776，中位數 0.500，樣本 SD 0.553，Q1 0.500，Q3 1.000，IQR 0.500\n\n某組 Q1、相鄰值或鬚端重合時，線條會疊在一起，看似少了一條；不是沒有第 25 百分位。此 TXT 以 n＋1 插值時男性 Q1 為 0.375，不一定重現舊圖的重合，須同時核對資料版本與四分位規則。",
+    "lab": "flat-time",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "想想兩條不同意義的線是否可能畫在同位置。",
+      "若 Q1 等於鬚端或其他界線，視覺上會重合。",
+      "還要核對四分位算法與資料版本；本版數據不保證重現舊圖。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q17",
+    "chapter": 2,
+    "number": 17,
+    "page": 120,
+    "lesson": "stem-leaf",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-flatulence"
+    ],
+    "prompt": "為 howlong 畫莖葉圖，解讀形狀。",
+    "answer": "以年為單位，保留兩位小數：例如鍵值 0｜50＝0.50 年；葉可用兩位數字，避免把 0.1 和 0.01 混淆。資料多在較短期間，少數至 2、3 年，右端較長。下方提供保留兩位小數的莖葉輸出；不要直接把所有小數取整。",
+    "lab": "flat-time",
+    "figure": null,
+    "mode": "stem",
+    "hints": [
+      "howlong 單位是年，含小數。",
+      "先訂鍵值，保留 0.1、0.25、0.5 等不同值。",
+      "用整數年為莖、兩位小數為葉，避免取整把差異全部消掉。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q18",
+    "chapter": 2,
+    "number": 18,
+    "page": 120,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-weight"
+    ],
+    "prompt": "比較兩種病歷體重條件的預期看診時間盒鬚圖。",
+    "answer": "每列是醫師看到病歷後「表示願意花多久」，不是實際計時的看診。\n\n一般體重病歷（分鐘）：n＝33，平均 31.364，中位數 30.000，樣本 SD 9.864，Q1 22.500，Q3 40.000，IQR 17.500\n\n過重病歷（分鐘）：n＝38，平均 24.737，中位數 25.000，樣本 SD 9.653，Q1 18.750，Q3 30.000，IQR 11.250\n\n一般體重病歷組中心較高。比較時保留兩組共同數軸與高端個別點，尤其不能因過重組有 60 分鐘，就忽略整組分布。",
+    "lab": "physicians",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "分開一般體重與過重病歷條件。",
+      "用同一時間軸看中位數與箱長。",
+      "留意這裡是醫師回報的預期時間；高端 60 分鐘不能代替整組比較。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q19",
+    "chapter": 2,
+    "number": 19,
+    "page": 120,
+    "lesson": "histograms",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-weight"
+    ],
+    "prompt": "為一般體重、過重病歷的預期時間各畫直方圖。",
+    "answer": "兩組共用箱寬與起點，才能比較形狀。樣本數是 33 與 38，若要比較相對分布應除以各組人數。大量資料是 15、20、30 等整數，反映回報方式；不能把圖想成無限精細的連續測量。",
+    "lab": "physicians",
+    "figure": null,
+    "mode": "hist",
+    "hints": [
+      "兩組直方圖要能比較，分箱邊界就要相同。",
+      "組別有 33 與 38 人，考慮改用各組比例。",
+      "以同一最小最大範圍作共同箱，再比較集中位置與右尾。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q20",
+    "chapter": 2,
+    "number": 20,
+    "page": 120,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-weight"
+    ],
+    "prompt": "最高的預期看診時間屬於哪一組？",
+    "answer": "資料最大值為 60 分鐘，屬於過重病歷組（WEIGHT＝2）。單一最大值與該組平均較高是不同問題：該組平均仍較低。這也說明只看極端個案會錯過整體。",
+    "lab": "physicians",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "本題問單一最大值，不是最大平均。",
+      "分別找 WEIGHT＝1 和 2 的 TIME 最大值。",
+      "在附帶數據中定位 60，再看它的組別。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q21",
+    "chapter": 2,
+    "number": 21,
+    "page": 120,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-leniency"
+    ],
+    "prompt": "為四種微笑條件畫並排盒鬚圖。",
+    "answer": "代碼 1＝假笑、2＝真誠微笑、3＝苦笑、4＝中性。四組共用評分軸。\n\n假笑：n＝34，平均 5.368，中位數 5.500，樣本 SD 1.827，Q1 3.500，Q3 6.500，IQR 3.000\n\n真誠微笑：n＝34，平均 4.912，中位數 4.750，樣本 SD 1.681，Q1 3.500，Q3 6.125，IQR 2.625\n\n苦笑：n＝34，平均 4.912，中位數 4.750，樣本 SD 1.454，Q1 4.000，Q3 5.500，IQR 1.500\n\n中性：n＝34，平均 4.118，中位數 4.000，樣本 SD 1.523，Q1 2.875，Q3 5.125，IQR 2.250\n\n假笑組在此資料中心較高，但圖形重疊不能代替正式組間推論；此研究只用同一名被評對象，推廣也有限制。",
+    "lab": "smiles",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "確認四個 Smile 代碼的含義。",
+      "使用共同的寬鬆評分軸，逐組算 Q1、Q2、Q3。",
+      "比較中心與重疊，避免只看某組最高分。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q22",
+    "chapter": 2,
+    "number": 22,
+    "page": 120,
+    "lesson": "stem-leaf",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-leniency"
+    ],
+    "prompt": "為假笑與中性條件畫背對背莖葉圖。",
+    "answer": "分數有 0.5 的精度，可用整數部分為莖、兩位小數葉（00 或 50）；例如 5｜50＝5.50。讓兩組共用莖，再比較每列密度與中心。下方背對背輸出保留重複葉，不能把它變成不重複的分數清單。",
+    "lab": "smiles-two",
+    "figure": null,
+    "mode": "stem",
+    "hints": [
+      "只取假笑與中性兩組。",
+      "兩側要共用莖，葉保留 0.5 的精度。",
+      "可用 5｜50＝5.50；左邊葉反向排列，才能從共同莖往外讀。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q23",
+    "chapter": 2,
+    "number": 23,
+    "page": 120,
+    "lesson": "line-graphs",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-adhd"
+    ],
+    "prompt": "為四種 ADHD 劑量畫平均反應次數折線，哪些看起來較高？",
+    "answer": "各劑量平均為 D0（答對數） 39.750、D15（答對數） 39.667、D30（答對數） 44.333、D60（答對數） 44.708。依 0、0.15、0.30、0.60 mg/kg 的真實間距連線；0.30 與 0.60 平均較高，但兩者差距很小。它是同一批人的重複測量，不能只看均數線宣稱哪個劑量顯著較佳。",
+    "lab": "adhd",
+    "figure": null,
+    "mode": "line",
+    "hints": [
+      "劑量是數值，不是等距代碼。",
+      "先算四欄平均，按 0、.15、.30、.60 的間距放點。",
+      ".30 到 .60 的橫軸距離應是 .15 到 .30 的兩倍；均數高不等於顯著較佳。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q24",
+    "chapter": 2,
+    "number": 24,
+    "page": 121,
+    "lesson": "stem-leaf",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "為安慰劑 D0 答對數畫莖葉圖，描述分布。",
+    "answer": "用十位作莖、個位作葉，鍵值 3｜6＝36 次。多數落在二十至四十多，少數在五十以上，還有 71，右尾較長；對偏態的判斷也可與直方圖及本專案的動差偏態一起檢查。",
+    "lab": "adhd-zero",
+    "figure": null,
+    "mode": "stem",
+    "hints": [
+      "只取 D0 欄並排序。",
+      "十位作莖、個位作葉，重複值全部保留。",
+      "注意五十以上及 71 是否形成延伸到右側的尾巴。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q25",
+    "chapter": 2,
+    "number": 25,
+    "page": 121,
+    "lesson": "boxplots",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-adhd"
+    ],
+    "prompt": "為 ADHD 四個條件畫盒鬚圖。",
+    "answer": "每欄是一種劑量，把四欄分別畫箱，保留共同尺度。\n\nD0（答對數）：n＝24，平均 39.750，中位數 36.000，樣本 SD 11.315，Q1 33.000，Q3 49.500，IQR 16.500\n\nD15（答對數）：n＝24，平均 39.667，中位數 39.000，樣本 SD 9.135，Q1 34.250，Q3 48.000，IQR 13.750\n\nD30（答對數）：n＝24，平均 44.333，中位數 42.000，樣本 SD 11.772，Q1 36.000，Q3 55.250，IQR 19.250\n\nD60（答對數）：n＝24，平均 44.708，中位數 42.500，樣本 SD 12.320，Q1 35.000，Q3 55.500，IQR 20.500\n\n盒鬚圖沒有呈現「同一個孩子」的配對連結；若要分析效果差異，還須回到逐列配對資料，而非假設四組獨立。",
+    "lab": "adhd",
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "每一欄是同一批人的不同條件。",
+      "共同數軸畫四組箱子，標示各組筆數。",
+      "箱形沒有顯示個人的配對軌跡；解讀差異時別把四欄當獨立樣本。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q26",
+    "chapter": 2,
+    "number": 26,
+    "page": 121,
+    "lesson": "histograms",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics",
+      "case-sat"
+    ],
+    "prompt": "畫高中 GPA 與大學 GPA 的直方圖、莖葉圖，比較差異。",
+    "answer": "兩組各有 105 筆，採相同區間與精度。\n\n高中 GPA：n＝105，平均 3.076，中位數 3.170，樣本 SD 0.517，Q1 2.665，Q3 3.480，IQR 0.815\n\n大學 GPA：n＝105，平均 3.173，中位數 3.290，樣本 SD 0.447，Q1 3.010，Q3 3.475，IQR 0.465\n\n大學 GPA 在此資料較集中，中心略高；GPA 有上界，靠近上界的分布不應自動假設常態。比較同一批人的兩階段成績，不等於量尺難度完全相同。",
+    "lab": "gpa",
+    "figure": null,
+    "mode": "hist",
+    "hints": [
+      "確認 high_GPA 和 univ_GPA，不要拿到其他欄。",
+      "圖形用相同箱邊界、莖葉用相同精度。",
+      "比較中心和散布，且記住 GPA 有上界，測量階段也不同。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q27",
+    "chapter": 2,
+    "number": 27,
+    "page": 121,
+    "lesson": "line-graphs",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "原書三種處理的 8 個平均分數觀察點，如何呈現走勢？",
+    "answer": "每種處理一條線，縱軸為原書憂鬱評分（較低表示較少），橫軸第一點標 baseline，其後標觀察 1–7。原表沒有列出各觀察的確切週次，不能擅自假定等距星期；此圖僅比較觀察順序，不解讀每週斜率。各組均下降，但只有均數，無法比較不確定性或建立治療結論。",
+    "lab": "clinical",
+    "figure": null,
+    "mode": "series",
+    "hints": [
+      "時間順序資料通常可用多條折線。",
+      "三種處理各一條，縱軸同一評分。",
+      "原表沒列確切週次，先用 baseline 和觀察序號，不擅自解讀每週斜率。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q28",
+    "chapter": 2,
+    "number": 28,
+    "page": 121,
+    "lesson": "distributions",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "附圖歌手身高分布，用 B 開頭的哪個字形容？",
+    "answer": "Bimodal，雙峰。圖中約在 62–63 與 65–66 附近有兩個較高區域。這描述外形，不能僅憑雙峰就確定混合了哪兩種人。",
+    "lab": null,
+    "figure": "ch2-q28",
+    "mode": "box",
+    "hints": [
+      "數一下有幾個主要高峰。",
+      "題目提示 B 開頭的英文描述。",
+      "若有兩個峰，想想 bi- 這個字首的意思；但別直接猜兩群人的身分。"
+    ],
+    "book": "online-statistics"
+  },
+  {
+    "id": "ch2-q29",
+    "chapter": 2,
+    "number": 29,
+    "page": 122,
+    "lesson": "histograms",
+    "status": "draft",
+    "origin": "source-exercise-chinese-paraphrase",
+    "sources": [
+      "online-statistics"
+    ],
+    "prompt": "為 40 歲以上、尚未退休者的薪資畫直方圖：兩軸放什麼？預期形狀為何？",
+    "answer": "橫軸放同期間、同幣值定義的薪資區間；縱軸可為人數、比例或明示密度。常預期右偏：大多數薪資在較低區，少數高薪形成長右尾。但這只是合理預期，需實際資料確認，也要交代兼職、零收入等如何處理。",
+    "lab": null,
+    "figure": null,
+    "mode": "box",
+    "hints": [
+      "直方圖的橫軸是數值區間。",
+      "縱軸須交代是次數、比例還是密度。",
+      "少數很高薪者可能延伸右尾；這是事前預期，實際形狀要資料確認。"
+    ],
+    "book": "online-statistics"
+  }
+]
