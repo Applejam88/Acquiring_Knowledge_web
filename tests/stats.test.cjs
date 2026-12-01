@@ -1,0 +1,16 @@
+/* Run with Node: node tests/stats.test.cjs. No browser or npm installation needed. */
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const {Stats,Charts}=require('../web/stats.js');
+const near=(actual,expected)=>assert.ok(Math.abs(actual-expected)<1e-9,`${actual} vs ${expected}`);
+let checks=0;function test(name,fn){fn();checks++;console.log('PASS',name);}
+test('textbook n+1 interpolation and endpoint convention',()=>{near(Stats.quantile([3,5,7,8,9,11,13,15],.25),5.5);near(Stats.quantile([3,5,7,8,9,11,13,15],.75),12.5);assert.equal(Stats.quantile([7],0),7);assert.equal(Stats.quantile([7],1),7);assert.equal(Stats.quantile([],0.5),null);});
+test('population versus sample variance',()=>{const s=Stats.summary([1,2,4,5]);near(s.mean,3);near(s.variance,2.5);near(s.sampleVariance,10/3);near(s.sampleSD,Math.sqrt(10/3));});
+test('whiskers end at observed values, not fences',()=>{const a=[14,15,16,16,17,17,17,17,17,18,18,18,18,18,18,19,19,19,20,20,20,20,20,20,21,21,22,23,24,24,29],s=Stats.summary(a);near(s.q1,17);near(s.q3,20);near(s.highFence,24.5);near(s.highWhisker,24);assert.deepEqual(s.outliers,[29]);});
+test('constant and single value undefined statistics',()=>{const s=Stats.summary([4,4,4]);assert.equal(s.skew,null);assert.equal(s.kurtosis,null);assert.equal(s.variance,0);assert.equal(Stats.summary([4]).sampleSD,null);});
+test('negative affine transform preserves nonnegative SD',()=>{const a=[2,3,5,10],s=Stats.summary(a),t=Stats.summary(a.map(x=>7-3*x));near(t.mean,7-3*s.mean);near(t.sampleVariance,9*s.sampleVariance);near(t.sampleSD,3*s.sampleSD);near(t.skew,-s.skew);near(t.kurtosis,s.kurtosis);});
+test('histogram boundary counts include maximum exactly once',()=>{const bs=Stats.histogram([0,1,2,3,4],4,0,4);assert.deepEqual(bs.map(x=>x.count),[1,1,1,2]);for(const values of [[1,1,1],[-3,-2,-1],[.1,.2,.3]])assert.equal(Stats.histogram(values,7).reduce((s,b)=>s+b.count,0),values.length);});
+test('strict parser rejects invalid and dangerous input',()=>{assert.deepEqual(Stats.parse('1，2、3\n-4.5 1e2'),[1,2,3,-4.5,100]);for(const t of ['','2 hello','Infinity','NaN','0xff','<script>','1e101'])assert.throws(()=>Stats.parse(t));});
+test('SVG escapes group labels and all graph modes produce output',()=>{const gs=[{label:'<img onerror=evil()>',values:[1,2,3]},{label:'B',values:[4,5,6]}];for(const mode of ['box','hist','bar','horizontal','pie','stem','line','series']){const s=Charts.draw(gs,mode);assert.ok(s.length>100);assert.ok(!s.includes('<img'));assert.ok(!s.includes('NaN'));}});
+test('case data agree with independent published summaries',()=>{const d=JSON.parse(fs.readFileSync(path.join(__dirname,'../sources/datasets/statistics.json'),'utf8'));near(Stats.summary(d['adhd-zero'][0].values).mean,39.75);near(Stats.summary(d['stroop-colors'][0].values).mean,951/47);assert.equal(d['flat-day'][0].values.length,34);near(Stats.summary(d.physicians[1].values).max,60);});
+test('front-end JavaScript parses without running a browser',()=>{for(const file of ['app.js','graph.js','stats.js'])new vm.Script(fs.readFileSync(path.join(__dirname,'../web',file),'utf8'),{filename:file});});
+console.log(`${checks} statistical and JavaScript checks passed.`);

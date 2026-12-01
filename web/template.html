@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><!-- CONTENT_SECURITY_POLICY --><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>知序 · 跨書陪讀 Wiki</title><style>/*__CSS__*/</style></head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<aside class="sidebar" aria-label="學習導覽">
+ <a class="brand" href="#home"><span class="brand-icon">知</span><span>知序<span class="brand-small">LEARNING WIKI</span></span></a>
+ <p class="side-caption">從問題出發，把知識連起來</p>
+ <nav id="nav"><a href="#home" data-nav="home">⌂ <span>我的學習</span></a><a href="#books" data-nav="books">▤ <span>書籍導覽</span></a><div id="book-context"></div><div class="nav-divider"></div><a href="#lab" data-nav="lab">↔ <span>資料實驗室</span></a><a href="#graph" data-nav="graph">◎ <span>知識地圖</span></a><a href="#notes" data-nav="notes">▤ <span>我的筆記</span></a><a href="#sources" data-nav="sources">↗ <span>來源與整理紀錄</span></a></nav>
+ <div class="side-bottom"><span class="status-dot"></span>個人學習空間<p>筆記可存入本機資料夾 JSON。<br>教材狀態與學習進度分開記錄。</p><a href="#guide">使用與更新方式 →</a><button class="session-end" data-action="end-learning">結束本次學習</button></div>
+</aside>
+<div class="workspace">
+ <header class="topbar"><button id="menu-toggle" class="icon-button" aria-label="切換導覽" aria-expanded="false">☰</button><span id="breadcrumb">我的學習</span><label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜尋概念、問題或關鍵字" aria-label="搜尋教材"><kbd>/</kbd></label></header>
+ <main id="main" tabindex="-1"></main>
+ <footer>知序 · Learning Wiki <span>依原書學習，也保留自己的思考。</span></footer>
+</div>
+<dialog id="project-dialog" aria-labelledby="project-dialog-title"><div class="dialog-heading"><h2 id="project-dialog-title"></h2><button data-action="close-dialog" aria-label="關閉對話框">關閉</button></div><div id="project-dialog-body"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script id="wiki-data" type="application/json">/*__DATA__*/</script>
+<script>/*__THREE__*/</script><script>/*__STATS__*/</script><script>/*__TRACE__*/</script><script>/*__NOTES__*/</script><script>/*__GRAPH__*/</script><script>/*__APP__*/</script>
+</body></html>

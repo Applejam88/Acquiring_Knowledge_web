@@ -1,0 +1,381 @@
+{
+  "schema_version": 2,
+  "checked": "2026-11-30",
+  "chapters": [
+    {
+      "id": "online-statistics-1",
+      "title": "統計入門",
+      "english": "INTRODUCTION",
+      "pages": [
+        10,
+        64
+      ],
+      "description": "從資料、抽樣與測量開始，理解統計如何回答問題。",
+      "book": "online-statistics",
+      "number": 1
+    },
+    {
+      "id": "online-statistics-2",
+      "title": "看見資料",
+      "english": "GRAPHING DISTRIBUTIONS",
+      "pages": [
+        65,
+        122
+      ],
+      "description": "用合適圖形看分布，也看見圖表可能隱藏的資訊。",
+      "book": "online-statistics",
+      "number": 2
+    },
+    {
+      "id": "online-statistics-3",
+      "title": "摘要與比較",
+      "english": "SUMMARIZING DISTRIBUTIONS",
+      "pages": [
+        123,
+        163
+      ],
+      "description": "理解中心、散布與形狀，學會替每個摘要保留條件。",
+      "book": "online-statistics",
+      "number": 3
+    },
+    {
+      "id": "python-1",
+      "book": "python",
+      "number": 1,
+      "title": "程式的思考方式",
+      "english": "THE WAY OF THE PROGRAM",
+      "pages": [
+        29,
+        38
+      ],
+      "printed_pages": [
+        1,
+        10
+      ],
+      "description": "用 Python 3 理解程式、問題拆解、除錯與形式語言。"
+    },
+    {
+      "id": "python-2",
+      "book": "python",
+      "number": 2,
+      "title": "變數、運算式與陳述式",
+      "english": "VARIABLES, EXPRESSIONS AND STATEMENTS",
+      "pages": [
+        39,
+        50
+      ],
+      "printed_pages": [
+        11,
+        22
+      ],
+      "description": "追蹤值、型別、指定與輸出，辨認舊版 Python 的差異。"
+    }
+  ],
+  "books": [
+    {
+      "id": "online-statistics",
+      "short_title": "統計學",
+      "title": "Online Statistics Education / Introduction to Statistics",
+      "catalog_url": "https://open.umn.edu/opentextbooks/textbooks/introduction-to-statistics",
+      "primary_url": "https://onlinestatbook.com/2/index.html",
+      "processing_status": "第 1–3 章已讀／待審草稿",
+      "version_note": "本機 692 頁 PDF，David M. Lane 為主要編者；章內作者依原書署名。",
+      "scope": "已讀 PDF p10–163；案例僅補必要欄位與數值。",
+      "rights_note": "本機扉頁及作者網站：public domain。",
+      "discrepancy": "目錄使用 CC0 標示；本次記錄為作者公有領域聲明，不另斷言同一法律工具。",
+      "files": [
+        "Online_Statistics_Education.pdf"
+      ],
+      "subject": "statistics",
+      "pdf_url": "https://onlinestatbook.com/Online_Statistics_Education.pdf"
+    },
+    {
+      "id": "economics",
+      "short_title": "經濟學",
+      "title": "Principles of Economics 3e",
+      "catalog_url": "https://open.umn.edu/opentextbooks/textbooks/principles-of-economics-191",
+      "primary_url": "https://openstax.org/books/principles-economics-3e/pages/preface",
+      "processing_status": "待整理",
+      "version_note": "本機 Principles of Economics 3e，995 頁；版權頁 2026 Rice University。",
+      "scope": "只登錄版本與授權，不匯入教材。",
+      "rights_note": "本機 PDF p4：CC BY-NC-SA 4.0。",
+      "discrepancy": "目錄條目顯示 CC BY，與本機版本不同；不把目錄舊標示套在此 PDF。",
+      "files": [
+        "principles-economics-3e_-_WEB.pdf"
+      ],
+      "subject": "pending"
+    },
+    {
+      "id": "quantum",
+      "short_title": "量子計算",
+      "title": "Quantum Computing",
+      "catalog_url": "https://open.umn.edu/opentextbooks/textbooks/quantum-computing",
+      "primary_url": "https://open.umn.edu/opentextbooks/textbooks/quantum-computing",
+      "processing_status": "待整理",
+      "version_note": "Ioannis Karafyllidis；本機檔名 1970-KARAFYLLIDIS-Quantum Computing.pdf，共 236 頁。",
+      "scope": "只登錄來源，不依檔名 1970 推論出版年份。",
+      "rights_note": "目錄條目：CC BY-NC-SA；逐項再利用時仍需核對本機版與例外。",
+      "discrepancy": "尚未匯入正文，個別素材不視為已全數查核。",
+      "files": [
+        "1970-KARAFYLLIDIS-Quantum Computing.pdf"
+      ],
+      "subject": "pending"
+    },
+    {
+      "id": "database",
+      "short_title": "資料庫設計",
+      "title": "Database Design – 2nd Edition",
+      "catalog_url": "https://open.umn.edu/opentextbooks/textbooks/database-design-2nd-edition",
+      "primary_url": "https://opentextbc.ca/dbdesign01/",
+      "processing_status": "待整理",
+      "version_note": "BCcampus／Adrienne Watt、Nelson Eng；PDF 為主要版本，EPUB 為另一格式。",
+      "scope": "同書只建一個書籍節點，尚未整理正文。",
+      "rights_note": "EPUB 版權頁：CC BY 4.0，保留另有標示的例外。",
+      "discrepancy": "正式取用 PDF 各節與圖像前再查相應例外；本次不匯入。",
+      "files": [
+        "Database-Design-2nd-Edition-1660153697.pdf"
+      ],
+      "subject": "pending"
+    },
+    {
+      "id": "python",
+      "short_title": "Python 思考方法",
+      "title": "How to Think Like a Computer Scientist: Learning with Python",
+      "catalog_url": "https://open.umn.edu/opentextbooks/textbooks/how-to-think-like-a-computer-scientist-learning-with-python",
+      "primary_url": "https://www.greenteapress.com/thinkpython/thinkCSpy.pdf",
+      "processing_status": "第 1–2 章已讀／待審草稿",
+      "version_note": "本機 thinkCSpy.pdf 共 280 頁；2002 初版／2008 第二次印刷。",
+      "scope": "PDF p29–50（書內 p1–22）；以 Python 3 解說並保留舊版差異。",
+      "rights_note": "本機 PDF p4：GNU FDL 1.1 或更新版本；本版 Python 改編教材依此授權。",
+      "discrepancy": "保留 Foreword、Preface、Contributor List 不變章節、原版權聲明、History 及完整授權；目錄 CC BY 不套用本機版本。",
+      "files": [
+        "thinkCSpy.pdf"
+      ],
+      "subject": "programming",
+      "pdf_url": "https://www.greenteapress.com/thinkpython/thinkCSpy.pdf"
+    }
+  ],
+  "files": [
+    {
+      "book": "online-statistics",
+      "local_path": "raw/Online_Statistics_Education.pdf",
+      "bytes": 34118287,
+      "sha256": "bb7f569da1981e8ee28d36e8d13cf5addfb58d991f82e9845374119421cef054",
+      "snapshot_date": "2026-11-30",
+      "redistribute_raw": false
+    },
+    {
+      "book": "economics",
+      "local_path": "raw/principles-economics-3e_-_WEB.pdf",
+      "bytes": 49444584,
+      "sha256": "2d2e7549e13a1975965bfb14a577a3d7935173ff10ca2e1d953815560590a4eb",
+      "snapshot_date": "2026-11-30",
+      "redistribute_raw": false
+    },
+    {
+      "book": "quantum",
+      "local_path": "raw/1970-KARAFYLLIDIS-Quantum Computing.pdf",
+      "bytes": 9609142,
+      "sha256": "83691b827d5c6714c5cd7b5ddf459de6d5e1243b61d46caba6b258bba5a70c02",
+      "snapshot_date": "2026-11-30",
+      "redistribute_raw": false
+    },
+    {
+      "book": "database",
+      "local_path": "raw/Database-Design-2nd-Edition-1660153697.pdf",
+      "bytes": 2956494,
+      "sha256": "e7dd4f76ae8a42ac8ef13880a737c2dbef469c45c1c4b1fcf097d4ab1184e3da",
+      "snapshot_date": "2026-11-30",
+      "redistribute_raw": false
+    },
+    {
+      "book": "database",
+      "local_path": "raw/Database-Design-2nd-Edition-1660153708.epub",
+      "bytes": 2432717,
+      "sha256": "942c736135be70254b3e6c86542d5d5ef3850ad4aedcaf95c663156ce8622bd0",
+      "snapshot_date": "2026-11-30",
+      "redistribute_raw": false,
+      "local_status": "removed-by-user",
+      "removed_at": "2026-12-01",
+      "removal_note": "使用者已移除另一格式；PDF 仍作主要來源，保留歷史版本與 SHA-256。"
+    },
+    {
+      "book": "python",
+      "local_path": "raw/thinkCSpy.pdf",
+      "bytes": 1024265,
+      "sha256": "19ec37dde818a4330b7391a8506208826233a08ac70ba6dbbde440a9e844bbd7",
+      "snapshot_date": "2026-11-30",
+      "redistribute_raw": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "online-statistics",
+      "kind": "book",
+      "url": "https://onlinestatbook.com/2/index.html",
+      "local_file": "raw/Online_Statistics_Education.pdf",
+      "rights_status": "public-domain-statement-verified",
+      "public_use_allowed": true,
+      "evidence": [
+        "本機 PDF 扉頁 public domain",
+        "https://onlinestatbook.com/2/index.html"
+      ],
+      "processed_pdf_pages": [
+        10,
+        163
+      ],
+      "use_scope": "中文重述、已核對的章末題圖裁切、數值資料；不沿用嵌入的第三方新聞圖片或照片",
+      "checked": "2026-11-30"
+    },
+    {
+      "id": "case-angry_moods",
+      "kind": "author-case-data",
+      "url": "https://onlinestatbook.com/2/case_studies/angry_moods.html",
+      "data_url": "https://onlinestatbook.com/2/case_studies/data/angry_moods.txt",
+      "rights_status": "factual-numeric-data-and-author-public-domain-statement",
+      "public_use_allowed": true,
+      "evidence": [
+        "https://onlinestatbook.com/2/index.html"
+      ],
+      "use_scope": "公開數值與必要欄位意義；不複製量表題項、照片或論文",
+      "numeric_rows": 78,
+      "checked": "2026-11-30",
+      "discrepancy": null
+    },
+    {
+      "id": "case-adhd",
+      "kind": "author-case-data",
+      "url": "https://onlinestatbook.com/2/case_studies/adhd.html",
+      "data_url": "https://onlinestatbook.com/2/case_studies/data/adhd.txt",
+      "rights_status": "factual-numeric-data-and-author-public-domain-statement",
+      "public_use_allowed": true,
+      "evidence": [
+        "https://onlinestatbook.com/2/index.html"
+      ],
+      "use_scope": "公開數值與必要欄位意義；不複製量表題項、照片或論文",
+      "numeric_rows": 24,
+      "checked": "2026-11-30",
+      "discrepancy": null
+    },
+    {
+      "id": "case-flatulence",
+      "kind": "author-case-data",
+      "url": "https://onlinestatbook.com/2/case_studies/flatulence.html",
+      "data_url": "https://onlinestatbook.com/2/case_studies/data/flatulence.txt",
+      "rights_status": "factual-numeric-data-and-author-public-domain-statement",
+      "public_use_allowed": true,
+      "evidence": [
+        "https://onlinestatbook.com/2/index.html"
+      ],
+      "use_scope": "公開數值與必要欄位意義；不複製量表題項、照片或論文",
+      "numeric_rows": 34,
+      "checked": "2026-11-30",
+      "discrepancy": "網頁稱 35 人；TXT 實際 34 列"
+    },
+    {
+      "id": "case-weight",
+      "kind": "author-case-data",
+      "url": "https://onlinestatbook.com/2/case_studies/weight.html",
+      "data_url": "https://onlinestatbook.com/2/case_studies/data/weight.txt",
+      "rights_status": "factual-numeric-data-and-author-public-domain-statement",
+      "public_use_allowed": true,
+      "evidence": [
+        "https://onlinestatbook.com/2/index.html"
+      ],
+      "use_scope": "公開數值與必要欄位意義；不複製量表題項、照片或論文",
+      "numeric_rows": 71,
+      "checked": "2026-11-30",
+      "discrepancy": null
+    },
+    {
+      "id": "case-leniency",
+      "kind": "author-case-data",
+      "url": "https://onlinestatbook.com/2/case_studies/leniency.html",
+      "data_url": "https://onlinestatbook.com/2/case_studies/data/leniency.txt",
+      "rights_status": "factual-numeric-data-and-author-public-domain-statement",
+      "public_use_allowed": true,
+      "evidence": [
+        "https://onlinestatbook.com/2/index.html"
+      ],
+      "use_scope": "公開數值與必要欄位意義；不複製量表題項、照片或論文",
+      "numeric_rows": 136,
+      "checked": "2026-11-30",
+      "discrepancy": null
+    },
+    {
+      "id": "case-stroop",
+      "kind": "author-case-data",
+      "url": "https://onlinestatbook.com/2/case_studies/stroop.html",
+      "data_url": "https://onlinestatbook.com/2/case_studies/data/stroop.txt",
+      "rights_status": "factual-numeric-data-and-author-public-domain-statement",
+      "public_use_allowed": true,
+      "evidence": [
+        "https://onlinestatbook.com/2/index.html"
+      ],
+      "use_scope": "公開數值與必要欄位意義；不複製量表題項、照片或論文",
+      "numeric_rows": 47,
+      "checked": "2026-11-30",
+      "discrepancy": null
+    },
+    {
+      "id": "case-sat",
+      "kind": "author-case-data",
+      "url": "https://onlinestatbook.com/2/case_studies/sat.html",
+      "data_url": "https://onlinestatbook.com/2/case_studies/data/sat.txt",
+      "rights_status": "factual-numeric-data-and-author-public-domain-statement",
+      "public_use_allowed": true,
+      "evidence": [
+        "https://onlinestatbook.com/2/index.html"
+      ],
+      "use_scope": "公開數值與必要欄位意義；不複製量表題項、照片或論文",
+      "numeric_rows": 105,
+      "checked": "2026-11-30",
+      "discrepancy": null
+    },
+    {
+      "id": "case-ratings",
+      "kind": "author-case-data",
+      "url": "https://onlinestatbook.com/2/case_studies/ratings.html",
+      "data_url": null,
+      "rights_status": "factual-numeric-data-and-author-public-domain-statement",
+      "public_use_allowed": true,
+      "evidence": [
+        "https://onlinestatbook.com/2/index.html"
+      ],
+      "use_scope": "公開數值與必要欄位意義；不複製量表題項、照片或論文",
+      "numeric_rows": null,
+      "checked": "2026-11-30",
+      "discrepancy": null
+    },
+    {
+      "id": "thinkcspy",
+      "kind": "book",
+      "url": "https://www.greenteapress.com/thinkpython/thinkCSpy.pdf",
+      "local_file": "raw/thinkCSpy.pdf",
+      "rights_status": "GFDL-1.1-or-later-with-invariant-sections",
+      "public_use_allowed": true,
+      "license": "GFDL-1.1-or-later",
+      "conditions": "Preserve copyright and license notices, title/history, Foreword, Preface, Contributor List; no Cover Texts.",
+      "compliance_path": "sources/licenses/thinkcspy",
+      "processed_pdf_pages": [
+        29,
+        50
+      ],
+      "checked": "2026-11-30"
+    },
+    {
+      "id": "python3-reference",
+      "kind": "official-documentation",
+      "url": "https://docs.python.org/3.13/",
+      "rights_status": "independent-factual-explanation",
+      "public_use_allowed": true,
+      "use_scope": "Python 3 語義事實及獨立原創示例，不複製官方文件段落或例題。",
+      "evidence": [
+        "https://docs.python.org/3.13/reference/expressions.html#operator-precedence",
+        "https://docs.python.org/3.13/reference/lexical_analysis.html",
+        "https://docs.python.org/3.13/tutorial/introduction.html"
+      ],
+      "checked": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "sections": [
+    {
+      "chapter": 1,
+      "source_section": "What Are Statistics?",
+      "pdf_pages": [
+        11,
+        12
+      ],
+      "lesson": "statistics",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Importance of Statistics",
+      "pdf_pages": [
+        13,
+        14
+      ],
+      "lesson": "importance",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Descriptive Statistics",
+      "pdf_pages": [
+        15,
+        19
+      ],
+      "lesson": "descriptive",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Inferential Statistics",
+      "pdf_pages": [
+        20,
+        25
+      ],
+      "lesson": "inference",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Variables",
+      "pdf_pages": [
+        26,
+        28
+      ],
+      "lesson": "variables",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Percentiles",
+      "pdf_pages": [
+        29,
+        33
+      ],
+      "lesson": "percentiles",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Levels of Measurement（含 Measurement）",
+      "pdf_pages": [
+        34,
+        39
+      ],
+      "lesson": "measurement",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Distributions",
+      "pdf_pages": [
+        40,
+        51
+      ],
+      "lesson": "distributions",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Summation Notation",
+      "pdf_pages": [
+        52,
+        54
+      ],
+      "lesson": "summation",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Linear Transformations",
+      "pdf_pages": [
+        55,
+        57
+      ],
+      "lesson": "linear",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Logarithms",
+      "pdf_pages": [
+        58,
+        60
+      ],
+      "lesson": "logarithms",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 1,
+      "source_section": "Statistical Literacy",
+      "pdf_pages": [
+        61,
+        61
+      ],
+      "lesson": "literacy-one",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 2,
+      "source_section": "Graphing Qualitative Variables",
+      "pdf_pages": [
+        66,
+        74
+      ],
+      "lesson": "qualitative-graphs",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 2,
+      "source_section": "Graphing Quantitative Variables",
+      "pdf_pages": [
+        75,
+        75
+      ],
+      "lesson": "quantitative-graphs",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 2,
+      "source_section": "Stem and Leaf Displays",
+      "pdf_pages": [
+        76,
+        81
+      ],
+      "lesson": "stem-leaf",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 2,
+      "source_section": "Histograms",
+      "pdf_pages": [
+        82,
+        85
+      ],
+      "lesson": "histograms",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 2,
+      "source_section": "Frequency Polygons",
+      "pdf_pages": [
+        86,
+        91
+      ],
+      "lesson": "frequency-polygons",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 2,
+      "source_section": "Box Plots",
+      "pdf_pages": [
+        92,
+        100
+      ],
+      "lesson": "boxplots",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 2,
+      "source_section": "Bar Charts",
+      "pdf_pages": [
+        101,
+        104
+      ],
+      "lesson": "bar-charts",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 2,
+      "source_section": "Line Graphs",
+      "pdf_pages": [
+        105,
+        108
+      ],
+      "lesson": "line-graphs",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 2,
+      "source_section": "Dot Plots",
+      "pdf_pages": [
+        109,
+        112
+      ],
+      "lesson": "dot-plots",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 2,
+      "source_section": "Statistical Literacy / References",
+      "pdf_pages": [
+        113,
+        115
+      ],
+      "lesson": "graph-literacy",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 3,
+      "source_section": "What is Central Tendency?",
+      "pdf_pages": [
+        124,
+        130
+      ],
+      "lesson": "central-tendency",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 3,
+      "source_section": "Measures of Central Tendency",
+      "pdf_pages": [
+        131,
+        133
+      ],
+      "lesson": "center-measures",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 3,
+      "source_section": "Median and Mean",
+      "pdf_pages": [
+        134,
+        135
+      ],
+      "lesson": "mean-median",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 3,
+      "source_section": "Additional Measures of Central Tendency",
+      "pdf_pages": [
+        136,
+        139
+      ],
+      "lesson": "additional-centers",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 3,
+      "source_section": "Comparing Measures of Central Tendency",
+      "pdf_pages": [
+        140,
+        143
+      ],
+      "lesson": "compare-centers",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 3,
+      "source_section": "Measures of Variability",
+      "pdf_pages": [
+        144,
+        151
+      ],
+      "lesson": "variability",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 3,
+      "source_section": "Shapes of Distributions",
+      "pdf_pages": [
+        152,
+        153
+      ],
+      "lesson": "shape",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 3,
+      "source_section": "Effects of Linear Transformations",
+      "pdf_pages": [
+        154,
+        155
+      ],
+      "lesson": "transform-effects",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 3,
+      "source_section": "Variance Sum Law I",
+      "pdf_pages": [
+        156,
+        157
+      ],
+      "lesson": "variance-sum",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "chapter": 3,
+      "source_section": "Statistical Literacy",
+      "pdf_pages": [
+        158,
+        158
+      ],
+      "lesson": "literacy-three",
+      "status": "draft",
+      "book": "online-statistics"
+    },
+    {
+      "book": "python",
+      "chapter": 1,
+      "source_section": "1.1",
+      "pdf_pages": [
+        29,
+        31
+      ],
+      "lesson": "py-language",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 1,
+      "source_section": "1.2",
+      "pdf_pages": [
+        31,
+        32
+      ],
+      "lesson": "py-program",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 1,
+      "source_section": "1.3",
+      "pdf_pages": [
+        32,
+        34
+      ],
+      "lesson": "py-debugging",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 1,
+      "source_section": "1.4",
+      "pdf_pages": [
+        34,
+        36
+      ],
+      "lesson": "py-formal-language",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 1,
+      "source_section": "1.5",
+      "pdf_pages": [
+        36,
+        36
+      ],
+      "lesson": "py-hello",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 1,
+      "source_section": "1.6",
+      "pdf_pages": [
+        36,
+        37
+      ],
+      "lesson": "py-glossary-one",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.1",
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "lesson": "py-types",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.2",
+      "pdf_pages": [
+        40,
+        41
+      ],
+      "lesson": "py-variables",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.3",
+      "pdf_pages": [
+        41,
+        43
+      ],
+      "lesson": "py-names",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.4",
+      "pdf_pages": [
+        43,
+        44
+      ],
+      "lesson": "py-statements",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.5",
+      "pdf_pages": [
+        44,
+        44
+      ],
+      "lesson": "py-expressions",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.6",
+      "pdf_pages": [
+        45,
+        45
+      ],
+      "lesson": "py-operators",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.7",
+      "pdf_pages": [
+        45,
+        46
+      ],
+      "lesson": "py-precedence",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.8",
+      "pdf_pages": [
+        46,
+        47
+      ],
+      "lesson": "py-strings",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.9",
+      "pdf_pages": [
+        47,
+        47
+      ],
+      "lesson": "py-composition",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.10",
+      "pdf_pages": [
+        47,
+        48
+      ],
+      "lesson": "py-comments",
+      "status": "draft"
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "source_section": "2.11",
+      "pdf_pages": [
+        48,
+        49
+      ],
+      "lesson": "py-glossary-two",
+      "status": "draft"
+    }
+  ],
+  "books": [
+    {
+      "book": "online-statistics",
+      "read_pdf_pages": [
+        10,
+        163
+      ],
+      "read_page_count": 154
+    },
+    {
+      "book": "python",
+      "read_pdf_pages": [
+        29,
+        50
+      ],
+      "read_page_count": 22,
+      "printed_pages": [
+        1,
+        22
+      ],
+      "blank_pdf_pages": [
+        38,
+        50
+      ],
+      "glossary_sections": [
+        "1.6",
+        "2.11"
+      ]
+    }
+  ],
+  "exercise_groups": [
+    {
+      "book": "online-statistics",
+      "chapter": 1,
+      "origin": "source-exercise-chinese-paraphrase",
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "book": "online-statistics",
+      "chapter": 2,
+      "origin": "source-exercise-chinese-paraphrase",
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "book": "online-statistics",
+      "chapter": 3,
+      "origin": "source-exercise-chinese-paraphrase",
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "book": "python",
+      "chapter": 1,
+      "origin": "source-inline-question-chinese-adaptation",
+      "numbers": [
+        1
+      ]
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "origin": "source-inline-question-chinese-adaptation",
+      "numbers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "book": "python",
+      "chapter": 1,
+      "origin": "project-original",
+      "numbers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "book": "python",
+      "chapter": 2,
+      "origin": "project-original",
+      "numbers": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "python_question_note": "原書沒有獨立章末題，整理 5 個內文提問，另有 8 原創綜合題與 17 原創小檢查；第 1 章導言併入 1.1，1.3.1–1.3.4 含在除錯小節，詞彙表完整涵蓋。",
+  "statistics_details": {
+    "source": "online-statistics",
+    "read_pdf_pages": [
+      10,
+      163
+    ],
+    "read_page_count": 154,
+    "chapter_overview_pages": [
+      10,
+      65,
+      123
+    ],
+    "references_pages": [
+      115
+    ],
+    "exercise_ranges": [
+      {
+        "chapter": 1,
+        "questions": [
+          1,
+          18
+        ],
+        "pages": [
+          62,
+          64
+        ]
+      },
+      {
+        "chapter": 2,
+        "questions": [
+          1,
+          29
+        ],
+        "pages": [
+          116,
+          122
+        ]
+      },
+      {
+        "chapter": 3,
+        "questions": [
+          1,
+          31
+        ],
+        "pages": [
+          159,
+          163
+        ]
+      }
+    ],
+    "notes": "Measurement 與 Levels of Measurement 按實際正文合併；Statistical Literacy 納入各章。"
+  },
+  "schema_version": 2
+}
